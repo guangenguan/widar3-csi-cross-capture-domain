@@ -1,8 +1,8 @@
-# Widar3.0 raw CSI cross-capture-domain audit (MDPI Sensors draft)
+# Widar3.0 raw CSI cross-capture-domain audit (ETRI Journal double-anonymous package)
 
 Reproducibility package for a raw Intel 5300 CSI gesture-recognition **protocol audit**. The manuscript frames the finding as a **cross-capture-domain generalization gap**. It does **not** claim that room effects are causally isolated from date and participant effects.
 
-Target venue: **MDPI *Sensors*** (article draft; not a final accepted manuscript).
+Target venue: **ETRI Journal** (Wiley). The manuscript source in `paper/` is prepared for **double-anonymous** peer review: author identity is omitted from the main text. A separate title page is **not** included in this public package.
 
 ## What is included
 
@@ -12,10 +12,10 @@ Target venue: **MDPI *Sensors*** (article draft; not a final accepted manuscript
 - `data/`: official dataset README excerpt and a sanitized data manifest (raw CSI archives are **not** bundled)
 - `results/` and `results/expanded/`: aggregate and seed-wise result CSVs, balanced-sampling manifests, confusion matrices, per-class tables, counts
 - `logs/`: training logs supporting the reported measurements
-- `paper/main.tex`: MDPI *Sensors* LaTeX source (`\documentclass[sensors,article,submit,oneauthor]{Definitions/mdpi}`)
-- `paper/Definitions/`: MDPI class / bibliography style files needed to compile
+- `paper/main.tex`: anonymized ETRI / Wiley NJD LaTeX source (`\documentclass[AMS,STIX2COL]{WileyNJD-v2}`)
+- `paper/WileyNJD-v2.cls`: Wiley NJD class file used for two-column layout
 - `paper/figs/`: protocol-comparison and within-room leave-one-user figures
-- `paper/main.pdf`: compiled draft PDF (regenerate after edits)
+- `paper/main.pdf`: compiled anonymized manuscript PDF (regenerate after edits)
 
 ## Claim scope
 
@@ -28,16 +28,14 @@ Across three seeds, grouped-random accuracy is **0.7206** (macro-F1 **0.7118**).
 
 Dataset subset: **67,496** nonempty receiver files / **11,250** instances (classroom 6750, hall 1500, office 3000).
 
-## Compile the MDPI manuscript
+## Compile the anonymized manuscript
 
-From `paper/` (requires a TeX engine that can resolve MDPI class dependencies; [Tectonic](https://tectonic-typesetting.github.io/) works):
+From `paper/` (Tectonic or a TeX Live install that provides the STIX fonts / `stix` package):
 
 ```bash
 cd paper
 tectonic main.tex
 ```
-
-Or with a conventional TeX Live / MiKTeX install that provides the packages loaded by `Definitions/mdpi.cls`.
 
 ## Reproduce experiments
 
@@ -58,9 +56,6 @@ Use the exact flags recorded at the top of `logs/expanded_all.log` and in `resul
 
 Dataset: Widar3.0, IEEE DataPort DOI [`10.21227/7znf-qp86`](https://doi.org/10.21227/7znf-qp86). See the included official README and sanitized manifest for archive sources, date/environment mapping, and gesture labels. Cite the Widar3.0 dataset and original work as listed in `paper/main.tex`.
 
-## Author checklist still open
+## Anonymity note
 
-- Correspondence e-mail (ORCID is filled: `0009-0001-9676-1853`)
-- Funding statement
-- Conflicts of interest statement
-- Public GitHub repository URL (placeholder in the Data Availability statement)
+This public tree is scrubbed for double-anonymous review. Do not add author names, affiliations, researcher identifiers, correspondence email, or account identifiers to files that will remain public during review.
