@@ -1,0 +1,609 @@
+load_metadata: kept=67496 empty=4 badname=0 gesture_filtered=22500 other_filter=0
+COUNTS {"by_environment": {"classroom": 6750, "hall": 1500, "office": 3000}, "by_environment_date": {"classroom/20181130": 6750, "hall/20181204": 750, "hall/20181209": 750, "office/20181211": 3000}, "by_environment_gesture": {"classroom/g1": 1125, "classroom/g2": 1125, "classroom/g3": 1125, "classroom/g4": 1125, "classroom/g5": 1125, "classroom/g6": 1125, "hall/g1": 250, "hall/g2": 250, "hall/g3": 250, "hall/g4": 250, "hall/g5": 250, "hall/g6": 250, "office/g1": 500, "office/g2": 500, "office/g3": 500, "office/g4": 500, "office/g5": 500, "office/g6": 500}, "by_environment_user": {"classroom/user10": 750, "classroom/user11": 750, "classroom/user12": 750, "classroom/user13": 750, "classroom/user14": 750, "classroom/user15": 750, "classroom/user16": 750, "classroom/user17": 750, "classroom/user5": 750, "hall/user1": 750, "hall/user6": 750, "office/user3": 750, "office/user7": 750, "office/user8": 750, "office/user9": 750}, "n_files": 67496, "n_instances": 11250}
+cache progress 200/67496 new=0 cached=200 fail=0 elapsed=0.0s
+cache progress 400/67496 new=0 cached=400 fail=0 elapsed=0.0s
+cache progress 600/67496 new=0 cached=600 fail=0 elapsed=0.0s
+cache progress 800/67496 new=0 cached=800 fail=0 elapsed=0.0s
+cache progress 1000/67496 new=0 cached=1000 fail=0 elapsed=0.0s
+cache progress 1200/67496 new=0 cached=1200 fail=0 elapsed=0.0s
+cache progress 1400/67496 new=0 cached=1400 fail=0 elapsed=0.0s
+cache progress 1600/67496 new=0 cached=1600 fail=0 elapsed=0.0s
+cache progress 1800/67496 new=0 cached=1800 fail=0 elapsed=0.0s
+cache progress 2000/67496 new=0 cached=2000 fail=0 elapsed=0.0s
+cache progress 2200/67496 new=0 cached=2200 fail=0 elapsed=0.0s
+cache progress 2400/67496 new=0 cached=2400 fail=0 elapsed=0.1s
+cache progress 2600/67496 new=0 cached=2600 fail=0 elapsed=0.1s
+cache progress 2800/67496 new=0 cached=2800 fail=0 elapsed=0.1s
+cache progress 3000/67496 new=0 cached=3000 fail=0 elapsed=0.1s
+cache progress 3200/67496 new=0 cached=3200 fail=0 elapsed=0.1s
+cache progress 3400/67496 new=0 cached=3400 fail=0 elapsed=0.1s
+cache progress 3600/67496 new=0 cached=3600 fail=0 elapsed=0.1s
+cache progress 3800/67496 new=0 cached=3800 fail=0 elapsed=0.1s
+cache progress 4000/67496 new=0 cached=4000 fail=0 elapsed=0.1s
+cache progress 4200/67496 new=0 cached=4200 fail=0 elapsed=0.1s
+cache progress 4400/67496 new=0 cached=4400 fail=0 elapsed=0.1s
+cache progress 4600/67496 new=0 cached=4600 fail=0 elapsed=0.1s
+cache progress 4800/67496 new=0 cached=4800 fail=0 elapsed=0.1s
+cache progress 5000/67496 new=0 cached=5000 fail=0 elapsed=0.1s
+cache progress 5200/67496 new=0 cached=5200 fail=0 elapsed=0.1s
+cache progress 5400/67496 new=0 cached=5400 fail=0 elapsed=0.1s
+cache progress 5600/67496 new=0 cached=5600 fail=0 elapsed=0.1s
+cache progress 5800/67496 new=0 cached=5800 fail=0 elapsed=0.1s
+cache progress 6000/67496 new=0 cached=6000 fail=0 elapsed=0.1s
+cache progress 6200/67496 new=0 cached=6200 fail=0 elapsed=0.1s
+cache progress 6400/67496 new=0 cached=6400 fail=0 elapsed=0.1s
+cache progress 6600/67496 new=0 cached=6600 fail=0 elapsed=0.1s
+cache progress 6800/67496 new=0 cached=6800 fail=0 elapsed=0.1s
+cache progress 7000/67496 new=0 cached=7000 fail=0 elapsed=0.2s
+cache progress 7200/67496 new=0 cached=7200 fail=0 elapsed=0.2s
+cache progress 7400/67496 new=0 cached=7400 fail=0 elapsed=0.2s
+cache progress 7600/67496 new=0 cached=7600 fail=0 elapsed=0.2s
+cache progress 7800/67496 new=0 cached=7800 fail=0 elapsed=0.2s
+cache progress 8000/67496 new=0 cached=8000 fail=0 elapsed=0.2s
+cache progress 8200/67496 new=0 cached=8200 fail=0 elapsed=0.2s
+cache progress 8400/67496 new=0 cached=8400 fail=0 elapsed=0.2s
+cache progress 8600/67496 new=0 cached=8600 fail=0 elapsed=0.2s
+cache progress 8800/67496 new=0 cached=8800 fail=0 elapsed=0.2s
+cache progress 9000/67496 new=0 cached=9000 fail=0 elapsed=0.2s
+cache progress 9200/67496 new=0 cached=9200 fail=0 elapsed=0.2s
+cache progress 9400/67496 new=0 cached=9400 fail=0 elapsed=0.2s
+cache progress 9600/67496 new=0 cached=9600 fail=0 elapsed=0.2s
+cache progress 9800/67496 new=0 cached=9800 fail=0 elapsed=0.2s
+cache progress 10000/67496 new=0 cached=10000 fail=0 elapsed=0.2s
+cache progress 10200/67496 new=0 cached=10200 fail=0 elapsed=0.2s
+cache progress 10400/67496 new=0 cached=10400 fail=0 elapsed=0.2s
+cache progress 10600/67496 new=0 cached=10600 fail=0 elapsed=0.2s
+cache progress 10800/67496 new=0 cached=10800 fail=0 elapsed=0.2s
+cache progress 11000/67496 new=0 cached=11000 fail=0 elapsed=0.2s
+cache progress 11200/67496 new=0 cached=11200 fail=0 elapsed=0.2s
+cache progress 11400/67496 new=0 cached=11400 fail=0 elapsed=0.2s
+cache progress 11600/67496 new=0 cached=11600 fail=0 elapsed=0.2s
+cache progress 11800/67496 new=0 cached=11800 fail=0 elapsed=0.2s
+cache progress 12000/67496 new=0 cached=12000 fail=0 elapsed=0.2s
+cache progress 12200/67496 new=0 cached=12200 fail=0 elapsed=0.3s
+cache progress 12400/67496 new=0 cached=12400 fail=0 elapsed=0.3s
+cache progress 12600/67496 new=0 cached=12600 fail=0 elapsed=0.3s
+cache progress 12800/67496 new=0 cached=12800 fail=0 elapsed=0.3s
+cache progress 13000/67496 new=0 cached=13000 fail=0 elapsed=0.3s
+cache progress 13200/67496 new=0 cached=13200 fail=0 elapsed=0.3s
+cache progress 13400/67496 new=0 cached=13400 fail=0 elapsed=0.3s
+cache progress 13600/67496 new=0 cached=13600 fail=0 elapsed=0.3s
+cache progress 13800/67496 new=0 cached=13800 fail=0 elapsed=0.3s
+cache progress 14000/67496 new=0 cached=14000 fail=0 elapsed=0.3s
+cache progress 14200/67496 new=0 cached=14200 fail=0 elapsed=0.3s
+cache progress 14400/67496 new=0 cached=14400 fail=0 elapsed=0.3s
+cache progress 14600/67496 new=0 cached=14600 fail=0 elapsed=0.3s
+cache progress 14800/67496 new=0 cached=14800 fail=0 elapsed=0.3s
+cache progress 15000/67496 new=0 cached=15000 fail=0 elapsed=0.3s
+cache progress 15200/67496 new=0 cached=15200 fail=0 elapsed=0.3s
+cache progress 15400/67496 new=0 cached=15400 fail=0 elapsed=0.3s
+cache progress 15600/67496 new=0 cached=15600 fail=0 elapsed=0.3s
+cache progress 15800/67496 new=0 cached=15800 fail=0 elapsed=0.3s
+cache progress 16000/67496 new=0 cached=16000 fail=0 elapsed=0.3s
+cache progress 16200/67496 new=0 cached=16200 fail=0 elapsed=0.3s
+cache progress 16400/67496 new=0 cached=16400 fail=0 elapsed=0.3s
+cache progress 16600/67496 new=0 cached=16600 fail=0 elapsed=0.3s
+cache progress 16800/67496 new=0 cached=16800 fail=0 elapsed=0.3s
+cache progress 17000/67496 new=0 cached=17000 fail=0 elapsed=0.4s
+cache progress 17200/67496 new=0 cached=17200 fail=0 elapsed=0.4s
+cache progress 17400/67496 new=0 cached=17400 fail=0 elapsed=0.4s
+cache progress 17600/67496 new=0 cached=17600 fail=0 elapsed=0.4s
+cache progress 17800/67496 new=0 cached=17800 fail=0 elapsed=0.4s
+cache progress 18000/67496 new=0 cached=18000 fail=0 elapsed=0.4s
+cache progress 18200/67496 new=0 cached=18200 fail=0 elapsed=0.4s
+cache progress 18400/67496 new=0 cached=18400 fail=0 elapsed=0.4s
+cache progress 18600/67496 new=0 cached=18600 fail=0 elapsed=0.4s
+cache progress 18800/67496 new=0 cached=18800 fail=0 elapsed=0.4s
+cache progress 19000/67496 new=0 cached=19000 fail=0 elapsed=0.4s
+cache progress 19200/67496 new=0 cached=19200 fail=0 elapsed=0.4s
+cache progress 19400/67496 new=0 cached=19400 fail=0 elapsed=0.4s
+cache progress 19600/67496 new=0 cached=19600 fail=0 elapsed=0.4s
+cache progress 19800/67496 new=0 cached=19800 fail=0 elapsed=0.4s
+cache progress 20000/67496 new=0 cached=20000 fail=0 elapsed=0.4s
+cache progress 20200/67496 new=0 cached=20200 fail=0 elapsed=0.4s
+cache progress 20400/67496 new=0 cached=20400 fail=0 elapsed=0.4s
+cache progress 20600/67496 new=0 cached=20600 fail=0 elapsed=0.4s
+cache progress 20800/67496 new=0 cached=20800 fail=0 elapsed=0.4s
+cache progress 21000/67496 new=0 cached=21000 fail=0 elapsed=0.4s
+cache progress 21200/67496 new=0 cached=21200 fail=0 elapsed=0.4s
+cache progress 21400/67496 new=0 cached=21400 fail=0 elapsed=0.4s
+cache progress 21600/67496 new=0 cached=21600 fail=0 elapsed=0.4s
+cache progress 21800/67496 new=0 cached=21800 fail=0 elapsed=0.4s
+cache progress 22000/67496 new=0 cached=22000 fail=0 elapsed=0.5s
+cache progress 22200/67496 new=0 cached=22200 fail=0 elapsed=0.5s
+cache progress 22400/67496 new=0 cached=22400 fail=0 elapsed=0.5s
+cache progress 22600/67496 new=0 cached=22600 fail=0 elapsed=0.5s
+cache progress 22800/67496 new=0 cached=22800 fail=0 elapsed=0.5s
+cache progress 23000/67496 new=0 cached=23000 fail=0 elapsed=0.5s
+cache progress 23200/67496 new=0 cached=23200 fail=0 elapsed=0.5s
+cache progress 23400/67496 new=0 cached=23400 fail=0 elapsed=0.5s
+cache progress 23600/67496 new=0 cached=23600 fail=0 elapsed=0.5s
+cache progress 23800/67496 new=0 cached=23800 fail=0 elapsed=0.5s
+cache progress 24000/67496 new=0 cached=24000 fail=0 elapsed=0.5s
+cache progress 24200/67496 new=0 cached=24200 fail=0 elapsed=0.5s
+cache progress 24400/67496 new=0 cached=24400 fail=0 elapsed=0.5s
+cache progress 24600/67496 new=0 cached=24600 fail=0 elapsed=0.5s
+cache progress 24800/67496 new=0 cached=24800 fail=0 elapsed=0.5s
+cache progress 25000/67496 new=0 cached=25000 fail=0 elapsed=0.5s
+cache progress 25200/67496 new=0 cached=25200 fail=0 elapsed=0.5s
+cache progress 25400/67496 new=0 cached=25400 fail=0 elapsed=0.5s
+cache progress 25600/67496 new=0 cached=25600 fail=0 elapsed=0.5s
+cache progress 25800/67496 new=0 cached=25800 fail=0 elapsed=0.5s
+cache progress 26000/67496 new=0 cached=26000 fail=0 elapsed=0.5s
+cache progress 26200/67496 new=0 cached=26200 fail=0 elapsed=0.5s
+cache progress 26400/67496 new=0 cached=26400 fail=0 elapsed=0.5s
+cache progress 26600/67496 new=0 cached=26600 fail=0 elapsed=0.5s
+cache progress 26800/67496 new=0 cached=26800 fail=0 elapsed=0.5s
+cache progress 27000/67496 new=0 cached=27000 fail=0 elapsed=0.5s
+cache progress 27200/67496 new=0 cached=27200 fail=0 elapsed=0.6s
+cache progress 27400/67496 new=0 cached=27400 fail=0 elapsed=0.6s
+cache progress 27600/67496 new=0 cached=27600 fail=0 elapsed=0.6s
+cache progress 27800/67496 new=0 cached=27800 fail=0 elapsed=0.6s
+cache progress 28000/67496 new=0 cached=28000 fail=0 elapsed=0.6s
+cache progress 28200/67496 new=0 cached=28200 fail=0 elapsed=0.6s
+cache progress 28400/67496 new=0 cached=28400 fail=0 elapsed=0.6s
+cache progress 28600/67496 new=0 cached=28600 fail=0 elapsed=0.6s
+cache progress 28800/67496 new=0 cached=28800 fail=0 elapsed=0.6s
+cache progress 29000/67496 new=0 cached=29000 fail=0 elapsed=0.6s
+cache progress 29200/67496 new=0 cached=29200 fail=0 elapsed=0.6s
+cache progress 29400/67496 new=0 cached=29400 fail=0 elapsed=0.6s
+cache progress 29600/67496 new=0 cached=29600 fail=0 elapsed=0.6s
+cache progress 29800/67496 new=0 cached=29800 fail=0 elapsed=0.6s
+cache progress 30000/67496 new=0 cached=30000 fail=0 elapsed=0.6s
+cache progress 30200/67496 new=0 cached=30200 fail=0 elapsed=0.6s
+cache progress 30400/67496 new=0 cached=30400 fail=0 elapsed=0.6s
+cache progress 30600/67496 new=0 cached=30600 fail=0 elapsed=0.6s
+cache progress 30800/67496 new=0 cached=30800 fail=0 elapsed=0.6s
+cache progress 31000/67496 new=0 cached=31000 fail=0 elapsed=0.6s
+cache progress 31200/67496 new=0 cached=31200 fail=0 elapsed=0.6s
+cache progress 31400/67496 new=0 cached=31400 fail=0 elapsed=0.6s
+cache progress 31600/67496 new=0 cached=31600 fail=0 elapsed=0.6s
+cache progress 31800/67496 new=0 cached=31800 fail=0 elapsed=0.6s
+cache progress 32000/67496 new=0 cached=32000 fail=0 elapsed=0.7s
+cache progress 32200/67496 new=0 cached=32200 fail=0 elapsed=0.7s
+cache progress 32400/67496 new=0 cached=32400 fail=0 elapsed=0.7s
+cache progress 32600/67496 new=0 cached=32600 fail=0 elapsed=0.7s
+cache progress 32800/67496 new=0 cached=32800 fail=0 elapsed=0.7s
+cache progress 33000/67496 new=0 cached=33000 fail=0 elapsed=0.7s
+cache progress 33200/67496 new=0 cached=33200 fail=0 elapsed=0.7s
+cache progress 33400/67496 new=0 cached=33400 fail=0 elapsed=0.7s
+cache progress 33600/67496 new=0 cached=33600 fail=0 elapsed=0.7s
+cache progress 33800/67496 new=0 cached=33800 fail=0 elapsed=0.7s
+cache progress 34000/67496 new=0 cached=34000 fail=0 elapsed=0.7s
+cache progress 34200/67496 new=0 cached=34200 fail=0 elapsed=0.7s
+cache progress 34400/67496 new=0 cached=34400 fail=0 elapsed=0.7s
+cache progress 34600/67496 new=0 cached=34600 fail=0 elapsed=0.7s
+cache progress 34800/67496 new=0 cached=34800 fail=0 elapsed=0.7s
+cache progress 35000/67496 new=0 cached=35000 fail=0 elapsed=0.7s
+cache progress 35200/67496 new=0 cached=35200 fail=0 elapsed=0.7s
+cache progress 35400/67496 new=0 cached=35400 fail=0 elapsed=0.7s
+cache progress 35600/67496 new=0 cached=35600 fail=0 elapsed=0.7s
+cache progress 35800/67496 new=0 cached=35800 fail=0 elapsed=0.7s
+cache progress 36000/67496 new=0 cached=36000 fail=0 elapsed=0.7s
+cache progress 36200/67496 new=0 cached=36200 fail=0 elapsed=0.7s
+cache progress 36400/67496 new=0 cached=36400 fail=0 elapsed=0.7s
+cache progress 36600/67496 new=0 cached=36600 fail=0 elapsed=0.7s
+cache progress 36800/67496 new=0 cached=36800 fail=0 elapsed=0.7s
+cache progress 37000/67496 new=0 cached=37000 fail=0 elapsed=0.7s
+cache progress 37200/67496 new=0 cached=37200 fail=0 elapsed=0.8s
+cache progress 37400/67496 new=0 cached=37400 fail=0 elapsed=0.8s
+cache progress 37600/67496 new=0 cached=37600 fail=0 elapsed=0.8s
+cache progress 37800/67496 new=0 cached=37800 fail=0 elapsed=0.8s
+cache progress 38000/67496 new=0 cached=38000 fail=0 elapsed=0.8s
+cache progress 38200/67496 new=0 cached=38200 fail=0 elapsed=0.8s
+cache progress 38400/67496 new=0 cached=38400 fail=0 elapsed=0.8s
+cache progress 38600/67496 new=0 cached=38600 fail=0 elapsed=0.8s
+cache progress 38800/67496 new=0 cached=38800 fail=0 elapsed=0.8s
+cache progress 39000/67496 new=0 cached=39000 fail=0 elapsed=0.8s
+cache progress 39200/67496 new=0 cached=39200 fail=0 elapsed=0.8s
+cache progress 39400/67496 new=0 cached=39400 fail=0 elapsed=0.8s
+cache progress 39600/67496 new=0 cached=39600 fail=0 elapsed=0.8s
+cache progress 39800/67496 new=0 cached=39800 fail=0 elapsed=0.8s
+cache progress 40000/67496 new=0 cached=40000 fail=0 elapsed=0.8s
+cache progress 40200/67496 new=0 cached=40200 fail=0 elapsed=0.8s
+cache progress 40400/67496 new=0 cached=40400 fail=0 elapsed=0.8s
+cache progress 40600/67496 new=0 cached=40600 fail=0 elapsed=0.8s
+cache progress 40800/67496 new=0 cached=40800 fail=0 elapsed=0.8s
+cache progress 41000/67496 new=0 cached=41000 fail=0 elapsed=0.8s
+cache progress 41200/67496 new=0 cached=41200 fail=0 elapsed=0.8s
+cache progress 41400/67496 new=0 cached=41400 fail=0 elapsed=0.8s
+cache progress 41600/67496 new=0 cached=41600 fail=0 elapsed=0.8s
+cache progress 41800/67496 new=0 cached=41800 fail=0 elapsed=0.8s
+cache progress 42000/67496 new=0 cached=42000 fail=0 elapsed=0.8s
+cache progress 42200/67496 new=0 cached=42200 fail=0 elapsed=0.9s
+cache progress 42400/67496 new=0 cached=42400 fail=0 elapsed=0.9s
+cache progress 42600/67496 new=0 cached=42600 fail=0 elapsed=0.9s
+cache progress 42800/67496 new=0 cached=42800 fail=0 elapsed=0.9s
+cache progress 43000/67496 new=0 cached=43000 fail=0 elapsed=0.9s
+cache progress 43200/67496 new=0 cached=43200 fail=0 elapsed=0.9s
+cache progress 43400/67496 new=0 cached=43400 fail=0 elapsed=0.9s
+cache progress 43600/67496 new=0 cached=43600 fail=0 elapsed=0.9s
+cache progress 43800/67496 new=0 cached=43800 fail=0 elapsed=0.9s
+cache progress 44000/67496 new=0 cached=44000 fail=0 elapsed=0.9s
+cache progress 44200/67496 new=0 cached=44200 fail=0 elapsed=0.9s
+cache progress 44400/67496 new=0 cached=44400 fail=0 elapsed=0.9s
+cache progress 44600/67496 new=0 cached=44600 fail=0 elapsed=0.9s
+cache progress 44800/67496 new=0 cached=44800 fail=0 elapsed=0.9s
+cache progress 45000/67496 new=0 cached=45000 fail=0 elapsed=0.9s
+cache progress 45200/67496 new=0 cached=45200 fail=0 elapsed=0.9s
+cache progress 45400/67496 new=0 cached=45400 fail=0 elapsed=0.9s
+cache progress 45600/67496 new=0 cached=45600 fail=0 elapsed=0.9s
+cache progress 45800/67496 new=0 cached=45800 fail=0 elapsed=0.9s
+cache progress 46000/67496 new=0 cached=46000 fail=0 elapsed=0.9s
+cache progress 46200/67496 new=0 cached=46200 fail=0 elapsed=0.9s
+cache progress 46400/67496 new=0 cached=46400 fail=0 elapsed=0.9s
+cache progress 46600/67496 new=0 cached=46600 fail=0 elapsed=0.9s
+cache progress 46800/67496 new=0 cached=46800 fail=0 elapsed=0.9s
+cache progress 47000/67496 new=0 cached=47000 fail=0 elapsed=0.9s
+cache progress 47200/67496 new=0 cached=47200 fail=0 elapsed=0.9s
+cache progress 47400/67496 new=0 cached=47400 fail=0 elapsed=1.0s
+cache progress 47600/67496 new=0 cached=47600 fail=0 elapsed=1.0s
+cache progress 47800/67496 new=0 cached=47800 fail=0 elapsed=1.0s
+cache progress 48000/67496 new=0 cached=48000 fail=0 elapsed=1.0s
+cache progress 48200/67496 new=0 cached=48200 fail=0 elapsed=1.0s
+cache progress 48400/67496 new=0 cached=48400 fail=0 elapsed=1.0s
+cache progress 48600/67496 new=0 cached=48600 fail=0 elapsed=1.0s
+cache progress 48800/67496 new=0 cached=48800 fail=0 elapsed=1.0s
+cache progress 49000/67496 new=0 cached=49000 fail=0 elapsed=1.0s
+cache progress 49200/67496 new=0 cached=49200 fail=0 elapsed=1.0s
+cache progress 49400/67496 new=0 cached=49400 fail=0 elapsed=1.0s
+cache progress 49600/67496 new=0 cached=49600 fail=0 elapsed=1.0s
+cache progress 49800/67496 new=0 cached=49800 fail=0 elapsed=1.0s
+cache progress 50000/67496 new=0 cached=50000 fail=0 elapsed=1.0s
+cache progress 50200/67496 new=0 cached=50200 fail=0 elapsed=1.0s
+cache progress 50400/67496 new=0 cached=50400 fail=0 elapsed=1.0s
+cache progress 50600/67496 new=0 cached=50600 fail=0 elapsed=1.0s
+cache progress 50800/67496 new=0 cached=50800 fail=0 elapsed=1.0s
+cache progress 51000/67496 new=0 cached=51000 fail=0 elapsed=1.0s
+cache progress 51200/67496 new=0 cached=51200 fail=0 elapsed=1.0s
+cache progress 51400/67496 new=0 cached=51400 fail=0 elapsed=1.0s
+cache progress 51600/67496 new=0 cached=51600 fail=0 elapsed=1.0s
+cache progress 51800/67496 new=0 cached=51800 fail=0 elapsed=1.0s
+cache progress 52000/67496 new=0 cached=52000 fail=0 elapsed=1.0s
+cache progress 52200/67496 new=0 cached=52200 fail=0 elapsed=1.1s
+cache progress 52400/67496 new=0 cached=52400 fail=0 elapsed=1.1s
+cache progress 52600/67496 new=0 cached=52600 fail=0 elapsed=1.1s
+cache progress 52800/67496 new=0 cached=52800 fail=0 elapsed=1.1s
+cache progress 53000/67496 new=0 cached=53000 fail=0 elapsed=1.1s
+cache progress 53200/67496 new=0 cached=53200 fail=0 elapsed=1.1s
+cache progress 53400/67496 new=0 cached=53400 fail=0 elapsed=1.1s
+cache progress 53600/67496 new=0 cached=53600 fail=0 elapsed=1.1s
+cache progress 53800/67496 new=0 cached=53800 fail=0 elapsed=1.1s
+cache progress 54000/67496 new=0 cached=54000 fail=0 elapsed=1.1s
+cache progress 54200/67496 new=0 cached=54200 fail=0 elapsed=1.1s
+cache progress 54400/67496 new=0 cached=54400 fail=0 elapsed=1.1s
+cache progress 54600/67496 new=0 cached=54600 fail=0 elapsed=1.1s
+cache progress 54800/67496 new=0 cached=54800 fail=0 elapsed=1.1s
+cache progress 55000/67496 new=0 cached=55000 fail=0 elapsed=1.1s
+cache progress 55200/67496 new=0 cached=55200 fail=0 elapsed=1.1s
+cache progress 55400/67496 new=0 cached=55400 fail=0 elapsed=1.1s
+cache progress 55600/67496 new=0 cached=55600 fail=0 elapsed=1.1s
+cache progress 55800/67496 new=0 cached=55800 fail=0 elapsed=1.1s
+cache progress 56000/67496 new=0 cached=56000 fail=0 elapsed=1.1s
+cache progress 56200/67496 new=0 cached=56200 fail=0 elapsed=1.1s
+cache progress 56400/67496 new=0 cached=56400 fail=0 elapsed=1.1s
+cache progress 56600/67496 new=0 cached=56600 fail=0 elapsed=1.1s
+cache progress 56800/67496 new=0 cached=56800 fail=0 elapsed=1.1s
+cache progress 57000/67496 new=0 cached=57000 fail=0 elapsed=1.1s
+cache progress 57200/67496 new=0 cached=57200 fail=0 elapsed=1.1s
+cache progress 57400/67496 new=0 cached=57400 fail=0 elapsed=1.2s
+cache progress 57600/67496 new=0 cached=57600 fail=0 elapsed=1.2s
+cache progress 57800/67496 new=0 cached=57800 fail=0 elapsed=1.2s
+cache progress 58000/67496 new=0 cached=58000 fail=0 elapsed=1.2s
+cache progress 58200/67496 new=0 cached=58200 fail=0 elapsed=1.2s
+cache progress 58400/67496 new=0 cached=58400 fail=0 elapsed=1.2s
+cache progress 58600/67496 new=0 cached=58600 fail=0 elapsed=1.2s
+cache progress 58800/67496 new=0 cached=58800 fail=0 elapsed=1.2s
+cache progress 59000/67496 new=0 cached=59000 fail=0 elapsed=1.2s
+cache progress 59200/67496 new=0 cached=59200 fail=0 elapsed=1.2s
+cache progress 59400/67496 new=0 cached=59400 fail=0 elapsed=1.2s
+cache progress 59600/67496 new=0 cached=59600 fail=0 elapsed=1.2s
+cache progress 59800/67496 new=0 cached=59800 fail=0 elapsed=1.2s
+cache progress 60000/67496 new=0 cached=60000 fail=0 elapsed=1.2s
+cache progress 60200/67496 new=0 cached=60200 fail=0 elapsed=1.2s
+cache progress 60400/67496 new=0 cached=60400 fail=0 elapsed=1.2s
+cache progress 60600/67496 new=0 cached=60600 fail=0 elapsed=1.2s
+cache progress 60800/67496 new=0 cached=60800 fail=0 elapsed=1.2s
+cache progress 61000/67496 new=0 cached=61000 fail=0 elapsed=1.2s
+cache progress 61200/67496 new=0 cached=61200 fail=0 elapsed=1.2s
+cache progress 61400/67496 new=0 cached=61400 fail=0 elapsed=1.2s
+cache progress 61600/67496 new=0 cached=61600 fail=0 elapsed=1.2s
+cache progress 61800/67496 new=0 cached=61800 fail=0 elapsed=1.2s
+cache progress 62000/67496 new=0 cached=62000 fail=0 elapsed=1.2s
+cache progress 62200/67496 new=0 cached=62200 fail=0 elapsed=1.3s
+cache progress 62400/67496 new=0 cached=62400 fail=0 elapsed=1.3s
+cache progress 62600/67496 new=0 cached=62600 fail=0 elapsed=1.3s
+cache progress 62800/67496 new=0 cached=62800 fail=0 elapsed=1.3s
+cache progress 63000/67496 new=0 cached=63000 fail=0 elapsed=1.3s
+cache progress 63200/67496 new=0 cached=63200 fail=0 elapsed=1.3s
+cache progress 63400/67496 new=0 cached=63400 fail=0 elapsed=1.3s
+cache progress 63600/67496 new=0 cached=63600 fail=0 elapsed=1.3s
+cache progress 63800/67496 new=0 cached=63800 fail=0 elapsed=1.3s
+cache progress 64000/67496 new=0 cached=64000 fail=0 elapsed=1.3s
+cache progress 64200/67496 new=0 cached=64200 fail=0 elapsed=1.3s
+cache progress 64400/67496 new=0 cached=64400 fail=0 elapsed=1.3s
+cache progress 64600/67496 new=0 cached=64600 fail=0 elapsed=1.3s
+cache progress 64800/67496 new=0 cached=64800 fail=0 elapsed=1.3s
+cache progress 65000/67496 new=0 cached=65000 fail=0 elapsed=1.3s
+cache progress 65200/67496 new=0 cached=65200 fail=0 elapsed=1.3s
+cache progress 65400/67496 new=0 cached=65400 fail=0 elapsed=1.3s
+cache progress 65600/67496 new=0 cached=65600 fail=0 elapsed=1.3s
+cache progress 65800/67496 new=0 cached=65800 fail=0 elapsed=1.3s
+cache progress 66000/67496 new=0 cached=66000 fail=0 elapsed=1.3s
+cache progress 66200/67496 new=0 cached=66200 fail=0 elapsed=1.3s
+cache progress 66400/67496 new=0 cached=66400 fail=0 elapsed=1.3s
+cache progress 66600/67496 new=0 cached=66600 fail=0 elapsed=1.3s
+cache progress 66800/67496 new=0 cached=66800 fail=0 elapsed=1.3s
+cache progress 67000/67496 new=0 cached=67000 fail=0 elapsed=1.3s
+cache progress 67200/67496 new=0 cached=67200 fail=0 elapsed=1.4s
+cache progress 67400/67496 new=0 cached=67400 fail=0 elapsed=1.4s
+cache progress 67496/67496 new=0 cached=67496 fail=0 elapsed=1.4s
+cache done new=0 cached=67496 fail=0 elapsed=1.4s
+gesture_classes=[1, 2, 3, 4, 5, 6] env_classes=['classroom', 'hall', 'office'] n_files=67496 n_instances=11250
+=== PILOT / MAIN gesture protocols ===
+  random_sample seed=7 epoch 1/20 loss=1.6455 elapsed=50.2s
+  random_sample seed=7 epoch 5/20 loss=1.4081 elapsed=231.2s
+  random_sample seed=7 epoch 10/20 loss=1.1845 elapsed=478.5s
+  random_sample seed=7 epoch 15/20 loss=1.1090 elapsed=810.2s
+  random_sample seed=7 epoch 20/20 loss=1.0680 elapsed=984.3s
+random_sample: seed=7 n_instances=2250 accuracy=0.7218 macro_f1=0.7234 n_train_files=53996 n_test_files=13500 device=cpu time=996.1s
+  leave_environment_classroom seed=7 epoch 1/20 loss=1.6861 elapsed=22.6s
+  leave_environment_classroom seed=7 epoch 5/20 loss=1.4648 elapsed=82.4s
+  leave_environment_classroom seed=7 epoch 10/20 loss=1.2780 elapsed=161.2s
+  leave_environment_classroom seed=7 epoch 15/20 loss=1.1293 elapsed=240.1s
+  leave_environment_classroom seed=7 epoch 20/20 loss=1.0420 elapsed=304.8s
+leave_environment_classroom: seed=7 n_instances=6750 accuracy=0.6034 macro_f1=0.5860 n_train_files=26996 n_test_files=40500 device=cpu time=404.4s
+  leave_environment_hall seed=7 epoch 1/20 loss=1.6282 elapsed=50.5s
+  leave_environment_hall seed=7 epoch 5/20 loss=1.3144 elapsed=224.9s
+  leave_environment_hall seed=7 epoch 10/20 loss=1.1941 elapsed=423.0s
+  leave_environment_hall seed=7 epoch 15/20 loss=1.0792 elapsed=604.1s
+  leave_environment_hall seed=7 epoch 20/20 loss=1.0373 elapsed=1121.5s
+leave_environment_hall: seed=7 n_instances=1500 accuracy=0.6993 macro_f1=0.6921 n_train_files=58497 n_test_files=8999 device=cpu time=1131.4s
+  leave_environment_office seed=7 epoch 1/20 loss=1.6492 elapsed=57.0s
+  leave_environment_office seed=7 epoch 5/20 loss=1.4472 elapsed=459.7s
+  leave_environment_office seed=7 epoch 10/20 loss=1.2059 elapsed=566.2s
+  leave_environment_office seed=7 epoch 15/20 loss=1.1163 elapsed=680.5s
+  leave_environment_office seed=7 epoch 20/20 loss=1.0672 elapsed=1086.1s
+leave_environment_office: seed=7 n_instances=3000 accuracy=0.6550 macro_f1=0.6298 n_train_files=49499 n_test_files=17997 device=cpu time=1101.5s
+  random_sample seed=11 epoch 1/20 loss=1.6395 elapsed=39.0s
+  random_sample seed=11 epoch 5/20 loss=1.3527 elapsed=222.9s
+  random_sample seed=11 epoch 10/20 loss=1.1792 elapsed=666.9s
+  random_sample seed=11 epoch 15/20 loss=1.1160 elapsed=818.5s
+  random_sample seed=11 epoch 20/20 loss=1.0740 elapsed=2064.1s
+random_sample: seed=11 n_instances=2250 accuracy=0.7098 macro_f1=0.6990 n_train_files=53996 n_test_files=13500 device=cpu time=2078.4s
+  leave_environment_classroom seed=11 epoch 1/20 loss=1.6844 elapsed=25.5s
+  leave_environment_classroom seed=11 epoch 5/20 loss=1.4658 elapsed=81.6s
+  leave_environment_classroom seed=11 epoch 10/20 loss=1.3142 elapsed=140.4s
+  leave_environment_classroom seed=11 epoch 15/20 loss=1.1220 elapsed=202.3s
+  leave_environment_classroom seed=11 epoch 20/20 loss=1.0420 elapsed=335.5s
+leave_environment_classroom: seed=11 n_instances=6750 accuracy=0.5883 macro_f1=0.5616 n_train_files=26996 n_test_files=40500 device=cpu time=396.9s
+  leave_environment_hall seed=11 epoch 1/20 loss=1.6480 elapsed=79.2s
+  leave_environment_hall seed=11 epoch 5/20 loss=1.3968 elapsed=257.6s
+  leave_environment_hall seed=11 epoch 10/20 loss=1.1620 elapsed=918.7s
+  leave_environment_hall seed=11 epoch 15/20 loss=1.0873 elapsed=1153.7s
+  leave_environment_hall seed=11 epoch 20/20 loss=1.0452 elapsed=1889.4s
+leave_environment_hall: seed=11 n_instances=1500 accuracy=0.6427 macro_f1=0.6282 n_train_files=58497 n_test_files=8999 device=cpu time=1896.5s
+  leave_environment_office seed=11 epoch 1/20 loss=1.6493 elapsed=39.9s
+  leave_environment_office seed=11 epoch 5/20 loss=1.4352 elapsed=152.8s
+  leave_environment_office seed=11 epoch 10/20 loss=1.1828 elapsed=304.3s
+  leave_environment_office seed=11 epoch 15/20 loss=1.1030 elapsed=524.0s
+  leave_environment_office seed=11 epoch 20/20 loss=1.0532 elapsed=698.0s
+leave_environment_office: seed=11 n_instances=3000 accuracy=0.6603 macro_f1=0.6155 n_train_files=49499 n_test_files=17997 device=cpu time=710.2s
+  random_sample seed=13 epoch 1/20 loss=1.6554 elapsed=45.5s
+  random_sample seed=13 epoch 5/20 loss=1.4139 elapsed=792.0s
+  random_sample seed=13 epoch 10/20 loss=1.1930 elapsed=10761.4s
+  random_sample seed=13 epoch 15/20 loss=1.1119 elapsed=11519.2s
+  random_sample seed=13 epoch 20/20 loss=1.0715 elapsed=16796.1s
+random_sample: seed=13 n_instances=2250 accuracy=0.7302 macro_f1=0.7129 n_train_files=53998 n_test_files=13498 device=cpu time=16825.2s
+  leave_environment_classroom seed=13 epoch 1/20 loss=1.6732 elapsed=95.1s
+  leave_environment_classroom seed=13 epoch 5/20 loss=1.4508 elapsed=9257.5s
+  leave_environment_classroom seed=13 epoch 10/20 loss=1.2399 elapsed=27632.2s
+  leave_environment_classroom seed=13 epoch 15/20 loss=1.1510 elapsed=29023.0s
+  leave_environment_classroom seed=13 epoch 20/20 loss=1.0475 elapsed=29257.1s
+leave_environment_classroom: seed=13 n_instances=6750 accuracy=0.6056 macro_f1=0.5656 n_train_files=26996 n_test_files=40500 device=cpu time=29342.4s
+  leave_environment_hall seed=13 epoch 1/20 loss=1.6340 elapsed=138.0s
+  leave_environment_hall seed=13 epoch 5/20 loss=1.3500 elapsed=7066.4s
+  leave_environment_hall seed=13 epoch 10/20 loss=1.1615 elapsed=21210.6s
+  leave_environment_hall seed=13 epoch 15/20 loss=1.0858 elapsed=24055.4s
+  leave_environment_hall seed=13 epoch 20/20 loss=1.0444 elapsed=31822.2s
+leave_environment_hall: seed=13 n_instances=1500 accuracy=0.6660 macro_f1=0.6353 n_train_files=58497 n_test_files=8999 device=cpu time=31835.1s
+  leave_environment_office seed=13 epoch 1/20 loss=1.6535 elapsed=98.2s
+  leave_environment_office seed=13 epoch 5/20 loss=1.4290 elapsed=409.5s
+  leave_environment_office seed=13 epoch 10/20 loss=1.1991 elapsed=770.1s
+  leave_environment_office seed=13 epoch 15/20 loss=1.1201 elapsed=1159.1s
+  leave_environment_office seed=13 epoch 20/20 loss=1.0743 elapsed=1576.4s
+leave_environment_office: seed=13 n_instances=3000 accuracy=0.6450 macro_f1=0.6123 n_train_files=49499 n_test_files=17997 device=cpu time=1599.2s
+wrote results/expanded/seedwise_results.csv (12 rows)
+=== ROOM PROBE ===
+  room_probe seed=7 epoch 1/20 loss=0.5075 elapsed=101.3s
+  room_probe seed=7 epoch 5/20 loss=0.1584 elapsed=236.6s
+  room_probe seed=7 epoch 10/20 loss=0.0963 elapsed=344.5s
+  room_probe seed=7 epoch 15/20 loss=0.0718 elapsed=541.4s
+  room_probe seed=7 epoch 20/20 loss=0.0573 elapsed=743.9s
+room_probe: seed=7 n_instances=2250 accuracy=1.0000 macro_f1=1.0000 n_train_files=53996 n_test_files=13500 device=cpu time=754.2s
+  room_probe seed=11 epoch 1/20 loss=0.5093 elapsed=47.3s
+  room_probe seed=11 epoch 5/20 loss=0.1507 elapsed=234.8s
+  room_probe seed=11 epoch 10/20 loss=0.0958 elapsed=470.3s
+  room_probe seed=11 epoch 15/20 loss=0.0751 elapsed=587.8s
+  room_probe seed=11 epoch 20/20 loss=0.0579 elapsed=713.3s
+room_probe: seed=11 n_instances=2250 accuracy=0.9996 macro_f1=0.9993 n_train_files=53996 n_test_files=13500 device=cpu time=720.2s
+  room_probe seed=13 epoch 1/20 loss=0.5125 elapsed=23.6s
+  room_probe seed=13 epoch 5/20 loss=0.1578 elapsed=126.0s
+  room_probe seed=13 epoch 10/20 loss=0.0899 elapsed=245.5s
+  room_probe seed=13 epoch 15/20 loss=0.0667 elapsed=362.8s
+  room_probe seed=13 epoch 20/20 loss=0.0570 elapsed=2865.6s
+room_probe: seed=13 n_instances=2250 accuracy=1.0000 macro_f1=1.0000 n_train_files=53998 n_test_files=13498 device=cpu time=2883.8s
+wrote results/expanded/seedwise_results.csv (15 rows)
+=== BALANCED CONTROL ===
+balance caps per gesture={1: 250, 2: 250, 3: 250, 4: 250, 5: 250, 6: 250} kept_instances=4500
+  balanced_random_sample seed=7 epoch 1/20 loss=1.7051 elapsed=10.2s
+  balanced_random_sample seed=7 epoch 5/20 loss=1.5217 elapsed=45.0s
+  balanced_random_sample seed=7 epoch 10/20 loss=1.4291 elapsed=88.5s
+  balanced_random_sample seed=7 epoch 15/20 loss=1.2891 elapsed=136.4s
+  balanced_random_sample seed=7 epoch 20/20 loss=1.1674 elapsed=180.9s
+balanced_random_sample: seed=7 n_instances=900 accuracy=0.6611 macro_f1=0.6415 n_train_files=21598 n_test_files=5400 device=cpu time=183.2s
+  balanced_leave_environment_classroom seed=7 epoch 1/20 loss=1.7340 elapsed=7.4s
+  balanced_leave_environment_classroom seed=7 epoch 5/20 loss=1.5127 elapsed=36.0s
+  balanced_leave_environment_classroom seed=7 epoch 10/20 loss=1.4252 elapsed=73.2s
+  balanced_leave_environment_classroom seed=7 epoch 15/20 loss=1.3439 elapsed=788.6s
+  balanced_leave_environment_classroom seed=7 epoch 20/20 loss=1.2637 elapsed=832.5s
+balanced_leave_environment_classroom: seed=7 n_instances=1500 accuracy=0.5020 macro_f1=0.4624 n_train_files=17998 n_test_files=9000 device=cpu time=847.3s
+  balanced_leave_environment_hall seed=7 epoch 1/20 loss=1.6945 elapsed=12.7s
+  balanced_leave_environment_hall seed=7 epoch 5/20 loss=1.5105 elapsed=155.2s
+  balanced_leave_environment_hall seed=7 epoch 10/20 loss=1.4170 elapsed=200.9s
+  balanced_leave_environment_hall seed=7 epoch 15/20 loss=1.2807 elapsed=327.5s
+  balanced_leave_environment_hall seed=7 epoch 20/20 loss=1.1711 elapsed=376.9s
+balanced_leave_environment_hall: seed=7 n_instances=1500 accuracy=0.5993 macro_f1=0.5773 n_train_files=17999 n_test_files=8999 device=cpu time=385.3s
+  balanced_leave_environment_office seed=7 epoch 1/20 loss=1.7310 elapsed=8.5s
+  balanced_leave_environment_office seed=7 epoch 5/20 loss=1.5493 elapsed=43.3s
+  balanced_leave_environment_office seed=7 epoch 10/20 loss=1.4604 elapsed=83.9s
+  balanced_leave_environment_office seed=7 epoch 15/20 loss=1.3458 elapsed=135.6s
+  balanced_leave_environment_office seed=7 epoch 20/20 loss=1.2253 elapsed=178.8s
+balanced_leave_environment_office: seed=7 n_instances=1500 accuracy=0.5833 macro_f1=0.5462 n_train_files=17999 n_test_files=8999 device=cpu time=182.5s
+balance caps per gesture={1: 250, 2: 250, 3: 250, 4: 250, 5: 250, 6: 250} kept_instances=4500
+  balanced_random_sample seed=11 epoch 1/20 loss=1.7119 elapsed=25.5s
+  balanced_random_sample seed=11 epoch 5/20 loss=1.5216 elapsed=104.1s
+  balanced_random_sample seed=11 epoch 10/20 loss=1.4412 elapsed=156.9s
+  balanced_random_sample seed=11 epoch 15/20 loss=1.3418 elapsed=205.3s
+  balanced_random_sample seed=11 epoch 20/20 loss=1.2255 elapsed=262.7s
+balanced_random_sample: seed=11 n_instances=900 accuracy=0.6711 macro_f1=0.6405 n_train_files=21597 n_test_files=5399 device=cpu time=266.0s
+  balanced_leave_environment_classroom seed=11 epoch 1/20 loss=1.7195 elapsed=7.6s
+  balanced_leave_environment_classroom seed=11 epoch 5/20 loss=1.5007 elapsed=39.2s
+  balanced_leave_environment_classroom seed=11 epoch 10/20 loss=1.4019 elapsed=88.2s
+  balanced_leave_environment_classroom seed=11 epoch 15/20 loss=1.3172 elapsed=137.5s
+  balanced_leave_environment_classroom seed=11 epoch 20/20 loss=1.2241 elapsed=639.2s
+balanced_leave_environment_classroom: seed=11 n_instances=1500 accuracy=0.5447 macro_f1=0.5453 n_train_files=17996 n_test_files=9000 device=cpu time=652.5s
+  balanced_leave_environment_hall seed=11 epoch 1/20 loss=1.7119 elapsed=25.5s
+  balanced_leave_environment_hall seed=11 epoch 5/20 loss=1.5107 elapsed=76.5s
+  balanced_leave_environment_hall seed=11 epoch 10/20 loss=1.4129 elapsed=130.8s
+  balanced_leave_environment_hall seed=11 epoch 15/20 loss=1.2653 elapsed=175.2s
+  balanced_leave_environment_hall seed=11 epoch 20/20 loss=1.1875 elapsed=211.9s
+balanced_leave_environment_hall: seed=11 n_instances=1500 accuracy=0.5553 macro_f1=0.5380 n_train_files=17997 n_test_files=8999 device=cpu time=219.3s
+  balanced_leave_environment_office seed=11 epoch 1/20 loss=1.7305 elapsed=7.7s
+  balanced_leave_environment_office seed=11 epoch 5/20 loss=1.5496 elapsed=46.5s
+  balanced_leave_environment_office seed=11 epoch 10/20 loss=1.4594 elapsed=93.8s
+  balanced_leave_environment_office seed=11 epoch 15/20 loss=1.3559 elapsed=153.1s
+  balanced_leave_environment_office seed=11 epoch 20/20 loss=1.2629 elapsed=196.8s
+balanced_leave_environment_office: seed=11 n_instances=1500 accuracy=0.5767 macro_f1=0.5511 n_train_files=17999 n_test_files=8997 device=cpu time=199.4s
+balance caps per gesture={1: 250, 2: 250, 3: 250, 4: 250, 5: 250, 6: 250} kept_instances=4500
+  balanced_random_sample seed=13 epoch 1/20 loss=1.7299 elapsed=28.3s
+  balanced_random_sample seed=13 epoch 5/20 loss=1.5245 elapsed=68.2s
+  balanced_random_sample seed=13 epoch 10/20 loss=1.4310 elapsed=136.3s
+  balanced_random_sample seed=13 epoch 15/20 loss=1.2781 elapsed=187.1s
+  balanced_random_sample seed=13 epoch 20/20 loss=1.2103 elapsed=238.8s
+balanced_random_sample: seed=13 n_instances=900 accuracy=0.6589 macro_f1=0.6370 n_train_files=21599 n_test_files=5400 device=cpu time=241.8s
+  balanced_leave_environment_classroom seed=13 epoch 1/20 loss=1.7200 elapsed=8.3s
+  balanced_leave_environment_classroom seed=13 epoch 5/20 loss=1.5094 elapsed=50.4s
+  balanced_leave_environment_classroom seed=13 epoch 10/20 loss=1.3905 elapsed=97.5s
+  balanced_leave_environment_classroom seed=13 epoch 15/20 loss=1.2503 elapsed=146.1s
+  balanced_leave_environment_classroom seed=13 epoch 20/20 loss=1.1741 elapsed=203.3s
+balanced_leave_environment_classroom: seed=13 n_instances=1500 accuracy=0.5893 macro_f1=0.5478 n_train_files=17999 n_test_files=9000 device=cpu time=206.3s
+  balanced_leave_environment_hall seed=13 epoch 1/20 loss=1.7043 elapsed=7.5s
+  balanced_leave_environment_hall seed=13 epoch 5/20 loss=1.5082 elapsed=44.4s
+  balanced_leave_environment_hall seed=13 epoch 10/20 loss=1.4186 elapsed=97.6s
+  balanced_leave_environment_hall seed=13 epoch 15/20 loss=1.2651 elapsed=153.4s
+  balanced_leave_environment_hall seed=13 epoch 20/20 loss=1.1878 elapsed=204.4s
+balanced_leave_environment_hall: seed=13 n_instances=1500 accuracy=0.5393 macro_f1=0.4974 n_train_files=18000 n_test_files=8999 device=cpu time=207.2s
+  balanced_leave_environment_office seed=13 epoch 1/20 loss=1.7299 elapsed=8.2s
+  balanced_leave_environment_office seed=13 epoch 5/20 loss=1.5535 elapsed=45.6s
+  balanced_leave_environment_office seed=13 epoch 10/20 loss=1.4776 elapsed=88.7s
+  balanced_leave_environment_office seed=13 epoch 15/20 loss=1.3657 elapsed=124.7s
+  balanced_leave_environment_office seed=13 epoch 20/20 loss=1.2680 elapsed=160.5s
+balanced_leave_environment_office: seed=13 n_instances=1500 accuracy=0.5947 macro_f1=0.5704 n_train_files=17999 n_test_files=9000 device=cpu time=162.7s
+wrote results/expanded/seedwise_results.csv (27 rows)
+=== WITHIN-ROOM LEAVE-ONE-USER ===
+within_user seeds=[7] (thinned from [7, 11, 13]; see TIME_ESTIMATE.md)
+  within_classroom_leave_user_5 seed=7 epoch 1/20 loss=1.6522 elapsed=41.3s
+  within_classroom_leave_user_5 seed=7 epoch 5/20 loss=1.4555 elapsed=966.8s
+  within_classroom_leave_user_5 seed=7 epoch 10/20 loss=1.2369 elapsed=2049.6s
+  within_classroom_leave_user_5 seed=7 epoch 15/20 loss=1.1296 elapsed=2166.4s
+  within_classroom_leave_user_5 seed=7 epoch 20/20 loss=1.0745 elapsed=2286.3s
+within_classroom_leave_user_5: seed=7 n_instances=750 accuracy=0.7453 macro_f1=0.7405 n_train_files=36000 n_test_files=4500 device=cpu time=2290.2s
+  within_classroom_leave_user_10 seed=7 epoch 1/20 loss=1.6515 elapsed=18.1s
+  within_classroom_leave_user_10 seed=7 epoch 5/20 loss=1.4469 elapsed=181.6s
+  within_classroom_leave_user_10 seed=7 epoch 10/20 loss=1.2329 elapsed=290.7s
+  within_classroom_leave_user_10 seed=7 epoch 15/20 loss=1.1297 elapsed=378.3s
+  within_classroom_leave_user_10 seed=7 epoch 20/20 loss=1.0565 elapsed=467.3s
+within_classroom_leave_user_10: seed=7 n_instances=750 accuracy=0.6813 macro_f1=0.6628 n_train_files=36000 n_test_files=4500 device=cpu time=472.1s
+  within_classroom_leave_user_11 seed=7 epoch 1/20 loss=1.6631 elapsed=17.4s
+  within_classroom_leave_user_11 seed=7 epoch 5/20 loss=1.4692 elapsed=97.1s
+  within_classroom_leave_user_11 seed=7 epoch 10/20 loss=1.2438 elapsed=298.3s
+  within_classroom_leave_user_11 seed=7 epoch 15/20 loss=1.1324 elapsed=392.5s
+  within_classroom_leave_user_11 seed=7 epoch 20/20 loss=1.0659 elapsed=502.1s
+within_classroom_leave_user_11: seed=7 n_instances=750 accuracy=0.7000 macro_f1=0.6950 n_train_files=36000 n_test_files=4500 device=cpu time=507.5s
+  within_classroom_leave_user_12 seed=7 epoch 1/20 loss=1.6723 elapsed=34.7s
+  within_classroom_leave_user_12 seed=7 epoch 5/20 loss=1.4667 elapsed=121.2s
+  within_classroom_leave_user_12 seed=7 epoch 10/20 loss=1.2240 elapsed=215.4s
+  within_classroom_leave_user_12 seed=7 epoch 15/20 loss=1.1308 elapsed=304.4s
+  within_classroom_leave_user_12 seed=7 epoch 20/20 loss=1.0794 elapsed=400.2s
+within_classroom_leave_user_12: seed=7 n_instances=750 accuracy=0.6893 macro_f1=0.6493 n_train_files=36000 n_test_files=4500 device=cpu time=401.8s
+  within_classroom_leave_user_13 seed=7 epoch 1/20 loss=1.6684 elapsed=118.4s
+  within_classroom_leave_user_13 seed=7 epoch 5/20 loss=1.4620 elapsed=236.0s
+  within_classroom_leave_user_13 seed=7 epoch 10/20 loss=1.2222 elapsed=332.6s
+  within_classroom_leave_user_13 seed=7 epoch 15/20 loss=1.1273 elapsed=431.4s
+  within_classroom_leave_user_13 seed=7 epoch 20/20 loss=1.0758 elapsed=542.5s
+within_classroom_leave_user_13: seed=7 n_instances=750 accuracy=0.7507 macro_f1=0.7355 n_train_files=36000 n_test_files=4500 device=cpu time=548.4s
+  within_classroom_leave_user_14 seed=7 epoch 1/20 loss=1.6573 elapsed=22.0s
+  within_classroom_leave_user_14 seed=7 epoch 5/20 loss=1.4702 elapsed=98.2s
+  within_classroom_leave_user_14 seed=7 epoch 10/20 loss=1.2535 elapsed=196.2s
+  within_classroom_leave_user_14 seed=7 epoch 15/20 loss=1.1394 elapsed=332.3s
+  within_classroom_leave_user_14 seed=7 epoch 20/20 loss=1.0791 elapsed=10154.2s
+within_classroom_leave_user_14: seed=7 n_instances=750 accuracy=0.6880 macro_f1=0.6663 n_train_files=36000 n_test_files=4500 device=cpu time=10157.7s
+  within_classroom_leave_user_15 seed=7 epoch 1/20 loss=1.6555 elapsed=21.6s
+  within_classroom_leave_user_15 seed=7 epoch 5/20 loss=1.4687 elapsed=908.4s
+  within_classroom_leave_user_15 seed=7 epoch 10/20 loss=1.2429 elapsed=1004.2s
+  within_classroom_leave_user_15 seed=7 epoch 15/20 loss=1.1224 elapsed=1111.5s
+  within_classroom_leave_user_15 seed=7 epoch 20/20 loss=1.0613 elapsed=1213.4s
+within_classroom_leave_user_15: seed=7 n_instances=750 accuracy=0.6800 macro_f1=0.6719 n_train_files=36000 n_test_files=4500 device=cpu time=1221.9s
+  within_classroom_leave_user_16 seed=7 epoch 1/20 loss=1.6579 elapsed=27.4s
+  within_classroom_leave_user_16 seed=7 epoch 5/20 loss=1.4601 elapsed=105.6s
+  within_classroom_leave_user_16 seed=7 epoch 10/20 loss=1.2352 elapsed=221.1s
+  within_classroom_leave_user_16 seed=7 epoch 15/20 loss=1.1337 elapsed=328.5s
+  within_classroom_leave_user_16 seed=7 epoch 20/20 loss=1.0727 elapsed=442.7s
+within_classroom_leave_user_16: seed=7 n_instances=750 accuracy=0.7213 macro_f1=0.7136 n_train_files=36000 n_test_files=4500 device=cpu time=444.5s
+  within_classroom_leave_user_17 seed=7 epoch 1/20 loss=1.6567 elapsed=20.6s
+  within_classroom_leave_user_17 seed=7 epoch 5/20 loss=1.4157 elapsed=92.2s
+  within_classroom_leave_user_17 seed=7 epoch 10/20 loss=1.1154 elapsed=246.1s
+  within_classroom_leave_user_17 seed=7 epoch 15/20 loss=1.0197 elapsed=423.2s
+  within_classroom_leave_user_17 seed=7 epoch 20/20 loss=0.9693 elapsed=608.2s
+within_classroom_leave_user_17: seed=7 n_instances=750 accuracy=0.3947 macro_f1=0.3834 n_train_files=36000 n_test_files=4500 device=cpu time=611.6s
+  within_hall_leave_user_1_dateconfounded seed=7 epoch 1/20 loss=1.7832 elapsed=10.3s
+  within_hall_leave_user_1_dateconfounded seed=7 epoch 5/20 loss=1.5769 elapsed=31.0s
+  within_hall_leave_user_1_dateconfounded seed=7 epoch 10/20 loss=1.4111 elapsed=55.7s
+  within_hall_leave_user_1_dateconfounded seed=7 epoch 15/20 loss=1.2840 elapsed=81.9s
+  within_hall_leave_user_1_dateconfounded seed=7 epoch 20/20 loss=1.1777 elapsed=103.1s
+within_hall_leave_user_1_dateconfounded: seed=7 n_instances=750 accuracy=0.3507 macro_f1=0.3055 n_train_files=4499 n_test_files=4500 device=cpu time=108.6s
+  within_hall_leave_user_6_dateconfounded seed=7 epoch 1/20 loss=1.7058 elapsed=5.2s
+  within_hall_leave_user_6_dateconfounded seed=7 epoch 5/20 loss=1.4895 elapsed=21.8s
+  within_hall_leave_user_6_dateconfounded seed=7 epoch 10/20 loss=1.3486 elapsed=42.3s
+  within_hall_leave_user_6_dateconfounded seed=7 epoch 15/20 loss=1.2375 elapsed=64.5s
+  within_hall_leave_user_6_dateconfounded seed=7 epoch 20/20 loss=1.1301 elapsed=88.6s
+within_hall_leave_user_6_dateconfounded: seed=7 n_instances=750 accuracy=0.3827 macro_f1=0.3612 n_train_files=4500 n_test_files=4499 device=cpu time=90.6s
+  within_office_leave_user_3 seed=7 epoch 1/20 loss=1.7126 elapsed=21.3s
+  within_office_leave_user_3 seed=7 epoch 5/20 loss=1.4703 elapsed=69.6s
+  within_office_leave_user_3 seed=7 epoch 10/20 loss=1.3631 elapsed=106.8s
+  within_office_leave_user_3 seed=7 epoch 15/20 loss=1.2795 elapsed=140.4s
+  within_office_leave_user_3 seed=7 epoch 20/20 loss=1.1835 elapsed=175.7s
+within_office_leave_user_3: seed=7 n_instances=750 accuracy=0.6027 macro_f1=0.5811 n_train_files=13497 n_test_files=4500 device=cpu time=179.2s
+  within_office_leave_user_7 seed=7 epoch 1/20 loss=1.6707 elapsed=7.9s
+  within_office_leave_user_7 seed=7 epoch 5/20 loss=1.4148 elapsed=44.2s
+  within_office_leave_user_7 seed=7 epoch 10/20 loss=1.2860 elapsed=77.3s
+  within_office_leave_user_7 seed=7 epoch 15/20 loss=1.2001 elapsed=109.2s
+  within_office_leave_user_7 seed=7 epoch 20/20 loss=1.1192 elapsed=149.5s
+within_office_leave_user_7: seed=7 n_instances=750 accuracy=0.3787 macro_f1=0.3797 n_train_files=13497 n_test_files=4500 device=cpu time=151.6s
+  within_office_leave_user_8 seed=7 epoch 1/20 loss=1.6777 elapsed=12.8s
+  within_office_leave_user_8 seed=7 epoch 5/20 loss=1.4120 elapsed=47.5s
+  within_office_leave_user_8 seed=7 epoch 10/20 loss=1.2943 elapsed=84.1s
+  within_office_leave_user_8 seed=7 epoch 15/20 loss=1.1721 elapsed=120.7s
+  within_office_leave_user_8 seed=7 epoch 20/20 loss=1.0119 elapsed=164.8s
+within_office_leave_user_8: seed=7 n_instances=750 accuracy=0.5507 macro_f1=0.5530 n_train_files=13499 n_test_files=4498 device=cpu time=166.6s
+  within_office_leave_user_9 seed=7 epoch 1/20 loss=1.7314 elapsed=6.4s
+  within_office_leave_user_9 seed=7 epoch 5/20 loss=1.4366 elapsed=34.5s
+  within_office_leave_user_9 seed=7 epoch 10/20 loss=1.3122 elapsed=71.9s
+  within_office_leave_user_9 seed=7 epoch 15/20 loss=1.1757 elapsed=105.5s
+  within_office_leave_user_9 seed=7 epoch 20/20 loss=1.0734 elapsed=148.9s
+within_office_leave_user_9: seed=7 n_instances=750 accuracy=0.5173 macro_f1=0.5034 n_train_files=13498 n_test_files=4499 device=cpu time=150.4s
+wrote results/expanded/seedwise_results.csv (42 rows)
+wrote results/expanded/seedwise_results.csv (42 rows)
+wrote results/expanded/aggregate_mean_range.csv
+DONE

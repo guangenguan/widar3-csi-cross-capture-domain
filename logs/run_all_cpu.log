@@ -1,0 +1,156 @@
+load_metadata: kept=13500 empty=3 badname=0 gesture_filtered=22500 other_filter=49497
+classes=[1, 2, 3, 4, 5, 6] envs=['classroom', 'hall', 'office'] users=['1', '3', '5', '7', '10'] dates=['20181130', '20181204', '20181211'] n_files=13500 n_instances=2250
+cache progress 200/13500 new=200 cached=0 fail=0 elapsed=1.7s
+cache progress 400/13500 new=400 cached=0 fail=0 elapsed=3.4s
+cache progress 600/13500 new=600 cached=0 fail=0 elapsed=5.5s
+cache progress 800/13500 new=800 cached=0 fail=0 elapsed=7.6s
+cache progress 1000/13500 new=1000 cached=0 fail=0 elapsed=9.5s
+cache progress 1200/13500 new=1200 cached=0 fail=0 elapsed=10.9s
+cache progress 1400/13500 new=1400 cached=0 fail=0 elapsed=12.4s
+cache progress 1600/13500 new=1600 cached=0 fail=0 elapsed=14.3s
+cache progress 1800/13500 new=1800 cached=0 fail=0 elapsed=16.2s
+cache progress 2000/13500 new=2000 cached=0 fail=0 elapsed=18.4s
+cache progress 2200/13500 new=2200 cached=0 fail=0 elapsed=20.6s
+cache progress 2400/13500 new=2400 cached=0 fail=0 elapsed=22.7s
+cache progress 2600/13500 new=2600 cached=0 fail=0 elapsed=24.8s
+cache progress 2800/13500 new=2800 cached=0 fail=0 elapsed=26.7s
+cache progress 3000/13500 new=3000 cached=0 fail=0 elapsed=28.6s
+cache progress 3200/13500 new=3200 cached=0 fail=0 elapsed=30.6s
+cache progress 3400/13500 new=3400 cached=0 fail=0 elapsed=32.8s
+cache progress 3600/13500 new=3600 cached=0 fail=0 elapsed=35.1s
+cache progress 3800/13500 new=3800 cached=0 fail=0 elapsed=36.9s
+cache progress 4000/13500 new=4000 cached=0 fail=0 elapsed=38.4s
+cache progress 4200/13500 new=4200 cached=0 fail=0 elapsed=40.1s
+cache progress 4400/13500 new=4400 cached=0 fail=0 elapsed=42.1s
+cache progress 4600/13500 new=4600 cached=0 fail=0 elapsed=44.2s
+cache progress 4800/13500 new=4800 cached=0 fail=0 elapsed=46.2s
+cache progress 5000/13500 new=5000 cached=0 fail=0 elapsed=48.5s
+cache progress 5200/13500 new=5200 cached=0 fail=0 elapsed=50.7s
+cache progress 5400/13500 new=5400 cached=0 fail=0 elapsed=52.9s
+cache progress 5600/13500 new=5600 cached=0 fail=0 elapsed=54.8s
+cache progress 5800/13500 new=5800 cached=0 fail=0 elapsed=56.7s
+cache progress 6000/13500 new=6000 cached=0 fail=0 elapsed=58.8s
+cache progress 6200/13500 new=6200 cached=0 fail=0 elapsed=61.1s
+cache progress 6400/13500 new=6400 cached=0 fail=0 elapsed=63.1s
+cache progress 6600/13500 new=6600 cached=0 fail=0 elapsed=64.7s
+cache progress 6800/13500 new=6800 cached=0 fail=0 elapsed=66.4s
+cache progress 7000/13500 new=7000 cached=0 fail=0 elapsed=68.3s
+cache progress 7200/13500 new=7200 cached=0 fail=0 elapsed=70.2s
+cache progress 7400/13500 new=7400 cached=0 fail=0 elapsed=72.5s
+cache progress 7600/13500 new=7600 cached=0 fail=0 elapsed=74.7s
+cache progress 7800/13500 new=7800 cached=0 fail=0 elapsed=76.8s
+cache progress 8000/13500 new=8000 cached=0 fail=0 elapsed=78.9s
+cache progress 8200/13500 new=8200 cached=0 fail=0 elapsed=81.0s
+cache progress 8400/13500 new=8400 cached=0 fail=0 elapsed=82.9s
+cache progress 8600/13500 new=8600 cached=0 fail=0 elapsed=85.0s
+cache progress 8800/13500 new=8800 cached=0 fail=0 elapsed=87.4s
+cache progress 9000/13500 new=9000 cached=0 fail=0 elapsed=89.7s
+cache progress 9200/13500 new=9200 cached=0 fail=0 elapsed=91.3s
+cache progress 9400/13500 new=9400 cached=0 fail=0 elapsed=92.8s
+cache progress 9600/13500 new=9600 cached=0 fail=0 elapsed=94.7s
+cache progress 9800/13500 new=9800 cached=0 fail=0 elapsed=96.7s
+cache progress 10000/13500 new=10000 cached=0 fail=0 elapsed=98.8s
+cache progress 10200/13500 new=10200 cached=0 fail=0 elapsed=101.0s
+cache progress 10400/13500 new=10400 cached=0 fail=0 elapsed=103.1s
+cache progress 10600/13500 new=10600 cached=0 fail=0 elapsed=105.2s
+cache progress 10800/13500 new=10800 cached=0 fail=0 elapsed=107.3s
+cache progress 11000/13500 new=11000 cached=0 fail=0 elapsed=109.1s
+cache progress 11200/13500 new=11200 cached=0 fail=0 elapsed=111.1s
+cache progress 11400/13500 new=11400 cached=0 fail=0 elapsed=113.4s
+cache progress 11600/13500 new=11600 cached=0 fail=0 elapsed=115.9s
+cache progress 11800/13500 new=11800 cached=0 fail=0 elapsed=118.1s
+cache progress 12000/13500 new=12000 cached=0 fail=0 elapsed=119.6s
+cache progress 12200/13500 new=12200 cached=0 fail=0 elapsed=121.3s
+cache progress 12400/13500 new=12400 cached=0 fail=0 elapsed=123.2s
+cache progress 12600/13500 new=12600 cached=0 fail=0 elapsed=125.3s
+cache progress 12800/13500 new=12800 cached=0 fail=0 elapsed=127.4s
+cache progress 13000/13500 new=13000 cached=0 fail=0 elapsed=129.5s
+cache progress 13200/13500 new=13200 cached=0 fail=0 elapsed=131.6s
+cache progress 13400/13500 new=13400 cached=0 fail=0 elapsed=133.7s
+cache progress 13500/13500 new=13500 cached=0 fail=0 elapsed=134.8s
+cache done new=13500 cached=0 fail=0 elapsed=134.8s
+  random_sample epoch 1/20 loss=1.7665 elapsed=9.7s
+  random_sample epoch 5/20 loss=1.5607 elapsed=39.7s
+  random_sample epoch 10/20 loss=1.4560 elapsed=71.8s
+  random_sample epoch 15/20 loss=1.3602 elapsed=101.1s
+  random_sample epoch 20/20 loss=1.2314 elapsed=131.4s
+random_sample: n_instances=450 accuracy=0.6222 macro_f1=0.5960 n_train_files=10800 n_test_files=2700 device=cpu time=132.8s
+  leave_environment_classroom epoch 1/20 loss=1.7441 elapsed=5.3s
+  leave_environment_classroom epoch 5/20 loss=1.5326 elapsed=22.3s
+  leave_environment_classroom epoch 10/20 loss=1.4193 elapsed=43.9s
+  leave_environment_classroom epoch 15/20 loss=1.3260 elapsed=65.9s
+  leave_environment_classroom epoch 20/20 loss=1.2556 elapsed=90.0s
+leave_environment_classroom: n_instances=900 accuracy=0.3778 macro_f1=0.3705 n_train_files=8100 n_test_files=5400 device=cpu time=91.9s
+  leave_environment_hall epoch 1/20 loss=1.7752 elapsed=5.3s
+  leave_environment_hall epoch 5/20 loss=1.5380 elapsed=29.7s
+  leave_environment_hall epoch 10/20 loss=1.4208 elapsed=63.7s
+  leave_environment_hall epoch 15/20 loss=1.3243 elapsed=100.0s
+  leave_environment_hall epoch 20/20 loss=1.1665 elapsed=694.5s
+leave_environment_hall: n_instances=450 accuracy=0.4222 macro_f1=0.3662 n_train_files=10800 n_test_files=2700 device=cpu time=695.7s
+  leave_environment_office epoch 1/20 loss=1.7621 elapsed=4.8s
+  leave_environment_office epoch 5/20 loss=1.5567 elapsed=23.9s
+  leave_environment_office epoch 10/20 loss=1.4388 elapsed=45.8s
+  leave_environment_office epoch 15/20 loss=1.3572 elapsed=66.4s
+  leave_environment_office epoch 20/20 loss=1.2746 elapsed=87.7s
+leave_environment_office: n_instances=900 accuracy=0.3600 macro_f1=0.2992 n_train_files=8100 n_test_files=5400 device=cpu time=89.4s
+  leave_position_1 epoch 1/20 loss=1.7619 elapsed=6.5s
+  leave_position_1 epoch 5/20 loss=1.5455 elapsed=32.3s
+  leave_position_1 epoch 10/20 loss=1.4327 elapsed=65.0s
+  leave_position_1 epoch 15/20 loss=1.3516 elapsed=96.9s
+  leave_position_1 epoch 20/20 loss=1.2310 elapsed=124.7s
+leave_position_1: n_instances=450 accuracy=0.5533 macro_f1=0.5268 n_train_files=10800 n_test_files=2700 device=cpu time=125.6s
+  leave_position_2 epoch 1/20 loss=1.7615 elapsed=4.7s
+  leave_position_2 epoch 5/20 loss=1.5370 elapsed=26.4s
+  leave_position_2 epoch 10/20 loss=1.4345 elapsed=55.3s
+  leave_position_2 epoch 15/20 loss=1.3008 elapsed=85.9s
+  leave_position_2 epoch 20/20 loss=1.1492 elapsed=120.2s
+leave_position_2: n_instances=450 accuracy=0.5978 macro_f1=0.5532 n_train_files=10800 n_test_files=2700 device=cpu time=121.2s
+  leave_position_3 epoch 1/20 loss=1.7616 elapsed=6.8s
+  leave_position_3 epoch 5/20 loss=1.5414 elapsed=33.5s
+  leave_position_3 epoch 10/20 loss=1.4415 elapsed=64.6s
+  leave_position_3 epoch 15/20 loss=1.3489 elapsed=93.1s
+  leave_position_3 epoch 20/20 loss=1.2113 elapsed=122.6s
+leave_position_3: n_instances=450 accuracy=0.6067 macro_f1=0.5970 n_train_files=10800 n_test_files=2700 device=cpu time=123.5s
+  leave_position_4 epoch 1/20 loss=1.7647 elapsed=5.6s
+  leave_position_4 epoch 5/20 loss=1.5722 elapsed=299.0s
+  leave_position_4 epoch 10/20 loss=1.4664 elapsed=364.4s
+  leave_position_4 epoch 15/20 loss=1.3760 elapsed=398.7s
+  leave_position_4 epoch 20/20 loss=1.2705 elapsed=433.2s
+leave_position_4: n_instances=450 accuracy=0.6400 macro_f1=0.6403 n_train_files=10800 n_test_files=2700 device=cpu time=435.5s
+  leave_position_5 epoch 1/20 loss=1.7613 elapsed=6.5s
+  leave_position_5 epoch 5/20 loss=1.5612 elapsed=30.8s
+  leave_position_5 epoch 10/20 loss=1.4587 elapsed=61.3s
+  leave_position_5 epoch 15/20 loss=1.3709 elapsed=92.0s
+  leave_position_5 epoch 20/20 loss=1.2431 elapsed=127.4s
+leave_position_5: n_instances=450 accuracy=0.6667 macro_f1=0.6480 n_train_files=10800 n_test_files=2700 device=cpu time=128.4s
+  leave_user_1 epoch 1/20 loss=1.7788 elapsed=9.0s
+  leave_user_1 epoch 5/20 loss=1.5308 elapsed=35.0s
+  leave_user_1 epoch 10/20 loss=1.4240 elapsed=68.7s
+  leave_user_1 epoch 15/20 loss=1.3274 elapsed=116.5s
+  leave_user_1 epoch 20/20 loss=1.1332 elapsed=149.7s
+leave_user_1: n_instances=450 accuracy=0.4244 macro_f1=0.3694 n_train_files=10800 n_test_files=2700 device=cpu time=150.5s
+  leave_user_3 epoch 1/20 loss=1.7728 elapsed=5.9s
+  leave_user_3 epoch 5/20 loss=1.5630 elapsed=31.1s
+  leave_user_3 epoch 10/20 loss=1.4569 elapsed=65.8s
+  leave_user_3 epoch 15/20 loss=1.3463 elapsed=99.6s
+  leave_user_3 epoch 20/20 loss=1.2107 elapsed=132.2s
+leave_user_3: n_instances=450 accuracy=0.6089 macro_f1=0.5553 n_train_files=10800 n_test_files=2700 device=cpu time=133.3s
+  leave_user_5 epoch 1/20 loss=1.7548 elapsed=6.8s
+  leave_user_5 epoch 5/20 loss=1.5461 elapsed=295.4s
+  leave_user_5 epoch 10/20 loss=1.4401 elapsed=327.4s
+  leave_user_5 epoch 15/20 loss=1.3646 elapsed=359.8s
+  leave_user_5 epoch 20/20 loss=1.2781 elapsed=392.1s
+leave_user_5: n_instances=450 accuracy=0.4111 macro_f1=0.3841 n_train_files=10800 n_test_files=2700 device=cpu time=393.2s
+  leave_user_7 epoch 1/20 loss=1.7582 elapsed=7.0s
+  leave_user_7 epoch 5/20 loss=1.5520 elapsed=33.2s
+  leave_user_7 epoch 10/20 loss=1.4429 elapsed=68.7s
+  leave_user_7 epoch 15/20 loss=1.3527 elapsed=102.4s
+  leave_user_7 epoch 20/20 loss=1.2266 elapsed=137.7s
+leave_user_7: n_instances=450 accuracy=0.4800 macro_f1=0.4344 n_train_files=10800 n_test_files=2700 device=cpu time=138.7s
+  leave_user_10 epoch 1/20 loss=1.7449 elapsed=7.1s
+  leave_user_10 epoch 5/20 loss=1.5322 elapsed=33.5s
+  leave_user_10 epoch 10/20 loss=1.4299 elapsed=69.1s
+  leave_user_10 epoch 15/20 loss=1.3339 elapsed=99.9s
+  leave_user_10 epoch 20/20 loss=1.2269 elapsed=130.7s
+leave_user_10: n_instances=450 accuracy=0.4578 macro_f1=0.4374 n_train_files=10800 n_test_files=2700 device=cpu time=131.6s
+wrote results/results_table.csv
