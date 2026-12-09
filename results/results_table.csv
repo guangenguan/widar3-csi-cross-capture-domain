@@ -1,0 +1,15 @@
+protocol,n_instances,accuracy,macro_f1,n_train_files,n_test_files,device
+random_sample,450,0.6222,0.5960,10800,2700,cpu
+leave_environment_classroom,900,0.3778,0.3705,8100,5400,cpu
+leave_environment_hall,450,0.4222,0.3662,10800,2700,cpu
+leave_environment_office,900,0.3600,0.2992,8100,5400,cpu
+leave_position_1,450,0.5533,0.5268,10800,2700,cpu
+leave_position_2,450,0.5978,0.5532,10800,2700,cpu
+leave_position_3,450,0.6067,0.5970,10800,2700,cpu
+leave_position_4,450,0.6400,0.6403,10800,2700,cpu
+leave_position_5,450,0.6667,0.6480,10800,2700,cpu
+leave_user_1,450,0.4244,0.3694,10800,2700,cpu
+leave_user_3,450,0.6089,0.5553,10800,2700,cpu
+leave_user_5,450,0.4111,0.3841,10800,2700,cpu
+leave_user_7,450,0.4800,0.4344,10800,2700,cpu
+leave_user_10,450,0.4578,0.4374,10800,2700,cpu
