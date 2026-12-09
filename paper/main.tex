@@ -1,0 +1,523 @@
+\documentclass[AMS,STIX2COL]{WileyNJD-v2}
+% Closest working Wiley NJD two-column option: AMS+STIX2COL on WileyNJD-v2.
+% Provided WileyNJD-v1.cls does not declare stixtwocol and forces onecolumn.
+
+\articletype{ORIGINAL ARTICLE}
+
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{multirow}
+\usepackage{graphicx}
+\usepackage{url}
+\usepackage{microtype}
+
+\graphicspath{{figs/}}
+\hypersetup{hidelinks,pdfauthor={}, pdfcreator={LaTeX}, pdfproducer={}}
+\renewcommand{\printjnlcitation}{}
+\raggedbottom
+
+\begin{document}
+
+\title{Cross-Capture-Domain Evaluation of Raw Wi-Fi CSI Gesture Recognition on Widar3.0}
+
+% Author identity omitted for double-anonymous peer review (see separate title page).
+\authormark{CROSS-CAPTURE-DOMAIN CSI EVALUATION}
+
+\abstract[Abstract]{Random train--test partitions can overestimate the performance expected when a Wi-Fi channel-state-information (CSI) gesture recognizer encounters a new capture domain. We evaluate a compact amplitude-based convolutional network on 11,250 gesture instances from three official Widar3.0 rooms, using raw Intel 5300 CSI and instance-grouped splits. Across three training seeds, grouped-random accuracy is 72.06\% (macro-F1 71.18\%), while leave-one-environment accuracy is 59.91--66.93\% (macro-F1 57.11--65.19\%). A class-balanced control retains a 7.88--11.84 percentage-point accuracy gap between random and held-out-environment evaluation. A diagnostic classifier predicts environment from the same CSI features with 99.99\% accuracy. However, the available recordings nest room, date, and participant composition; the probe therefore does not identify a room-only cause. We present these results as evidence of a cross-capture-domain generalization gap and a reproducible evaluation warning, rather than causal proof of room-shortcut learning.}
+
+\keywords{Wi-Fi sensing; channel state information; gesture recognition; domain generalization; evaluation protocol}
+
+\maketitle
+
+\section{Introduction}
+
+Wi-Fi CSI sensing recognizes motion through changes in wireless propagation. The same multipath sensitivity that makes CSI informative can also make learned representations dependent on capture conditions. A random split evaluates interpolation across examples drawn from the same pooled domains; deployment in an unseen room poses a different test. Related work on shortcut learning shows that high in-distribution accuracy can coexist with reliance on spurious cues~\cite{geirhos}.
+
+Widar3.0 studies cross-domain gesture recognition and derives body-coordinate velocity profiles (BVP) intended to capture domain-independent motion information~\cite{zheng2019,zhang2022}. Prior Widar3.0 reports emphasize domain-independent motion features and cross-domain recognition settings built around BVP. This work asks a narrower evaluation question on a deliberately simpler baseline: how does a fixed raw-CSI amplitude CNN change under instance-grouped random versus environment-disjoint evaluation, and does the difference remain under class balancing? We also measure how readily the same CSI features identify the capture environment. We do not propose a new recognition architecture, and we do not claim that the available data isolate a causal room effect.
+
+Our contribution is a documented raw-CSI protocol audit using the official compatible-label subset across three rooms, three seeds for the primary and balanced comparisons, and within-room user controls. All receiver files from one gesture instance stay in the same partition. The results quantify a cross-capture-domain gap and expose the confounding that prevents interpreting it as room-only shortcut evidence. The accompanying reproducibility package releases the aggregate tables, seed-wise scores, per-class metrics, and confusion matrices used below.
+
+\section{Materials and Methods}
+
+\subsection{Dataset}
+
+We use the official Widar3.0 CSI archives and README (IEEE DataPort DOI~\url{https://doi.org/10.21227/7znf-qp86})~\cite{dataset}. Filenames encode user, gesture, torso position, face orientation, repetition, and receiver; the second numeric field is the gesture. Capture date maps to room. We retain only dates with shared gesture semantics: 20181130 (classroom, Room 1), 20181204 and 20181209 (hall, Room 2), and 20181211 (office, Room 3). The six labels are Push\&Pull, Sweep, Clap, Slide, horizontal Draw-O, and horizontal Draw-Zigzag. On 20181209, only user 6 has all six compatible labels; user 2 is excluded.
+
+The resulting set contains 67,496 nonempty receiver files and 11,250 gesture instances: 6750 classroom, 1500 hall, and 3000 office instances (Table~\ref{tab:counts}). Four empty files listed in the dataset documentation are skipped. We use every eligible instance in this compatible-label subset. Gesture counts are uniform within each environment in the full subset (classroom 1125 per class; hall 250; office 500). Environment is nevertheless nested with capture date and participant set: the office has one compatible date, the hall splits evenly across two dates (750 instances each), and no participant appears across these rooms. Classroom users are \{5, 10--17\}, hall users are \{1, 6\}, and office users are \{3, 7--9\}, each contributing 750 instances in the retained subset.
+
+\begin{table}[!t]
+\caption{Compatible-label subset counts used in all experiments.\label{tab:counts}}
+\centering
+\scriptsize
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrr}
+\toprule
+\textbf{Environment} & \textbf{Date(s)} & \textbf{Users} & \textbf{Instances}\\
+\midrule
+Classroom & 20181130 & 9 & 6750\\
+Hall & 20181204, 20181209 & 2 & 1500\\
+Office & 20181211 & 4 & 3000\\
+\midrule
+Total & --- & 15 & 11,250\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\subsection{Representation and Classifier}
+
+We parse Intel 5300 bfee records using a csiread-based parser built on the Intel 5300 CSI tool format~\cite{halperin}. For each receiver file, complex CSI is converted to magnitude; packet sequences are deterministically sampled or edge-padded to 512 time steps. Channels are normalized per file by the median and median absolute deviation, stabilized by $10^{-5}$ and clipped to $[-8,8]$. The 1-D CNN uses convolutional blocks with 64 and 96 channels (kernel sizes 7 and 5), batch normalization, GELU, max pooling, global average pooling, and a six-class linear head. AdamW is used with learning rate $10^{-3}$, batch size 32, and 20 epochs. No BVP or DFS features are computed. Predictions are produced at the receiver-file level and then aggregated to instances as described below.
+
+\subsection{Evaluation Protocols}
+
+An instance is identified by date, user, gesture, position, orientation, and repetition. All receiver views of an instance are grouped for splitting; their predictions are combined by majority vote, with mean logits breaking ties. We report instance-level accuracy and macro-F1. Primary protocols are an 80/20 grouped-random split and leave-one-environment-out (LOEO), where two environments train and the third is tested. Each is repeated with seeds 7, 11, and 13.
+
+For a class-balanced control, we subsample the eligible instances to equalize gesture counts within each environment and repeat the random and LOEO protocols for the same three seeds. Because the full subset is already class-balanced within environment, the control primarily equalizes the contribution of environments with different absolute sizes when constructing the random baseline and the LOEO training pools under matched per-class quotas. A room probe uses the CSI representation to classify the three environments under the same grouped-random instance split. This is diagnostic only: participants are nested within environments, so it cannot distinguish room cues from participant or date cues. Finally, leave-one-user-out (LOUO) evaluations are run within each room with seed 7; hall results also change date and are marked date-confounded.
+
+\section{Results}
+
+\subsection{Protocol Comparison}
+
+For the standard protocol, LOEO accuracy is 5.13--12.15 percentage points below grouped-random accuracy, depending on the held-out room (Table~\ref{tab:res}). Under class balancing, the corresponding differences are 7.88--11.84 points. Thus class-frequency imbalance alone does not account for the observed protocol gap. The environment probe reaches 99.99\% mean accuracy (three-class chance: 33.3\%), showing that the input representation contains highly predictive capture-domain information. Because environment, date, and users are nested, this is not evidence that room identity alone is encoded or used by the gesture classifier.
+
+\begin{table}[!t]
+\caption{Three-seed instance-level means with seed ranges in parentheses.\label{tab:res}}
+\centering
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcc}
+\toprule
+\textbf{Protocol} & \textbf{Accuracy} & \textbf{Macro-F1}\\
+\midrule
+Random & 0.7206 (0.7098--0.7302) & 0.7118 (0.6990--0.7234)\\
+LOEO-classroom & 0.5991 (0.5883--0.6056) & 0.5711 (0.5616--0.5860)\\
+LOEO-hall & 0.6693 (0.6427--0.6993) & 0.6519 (0.6282--0.6921)\\
+LOEO-office & 0.6534 (0.6450--0.6603) & 0.6192 (0.6123--0.6298)\\
+Balanced random & 0.6637 (0.6589--0.6711) & 0.6397 (0.6370--0.6415)\\
+Balanced LOEO-classroom & 0.5453 (0.5020--0.5893) & 0.5185 (0.4624--0.5478)\\
+Balanced LOEO-hall & 0.5646 (0.5393--0.5993) & 0.5376 (0.4974--0.5773)\\
+Balanced LOEO-office & 0.5849 (0.5767--0.5947) & 0.5559 (0.5462--0.5704)\\
+Environment probe & 0.9999 (0.9996--1.0000) & 0.9998 (0.9993--1.0000)\\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+Seed-wise scores for the primary protocols are listed in Table~\ref{tab:seedwise}. Random accuracy spans 0.7098--0.7302 across seeds; LOEO-classroom stays near 0.59--0.61, while LOEO-hall shows the largest seed swing (0.6427--0.6993). Balanced controls remain below their random counterparts in every seed. Table~\ref{tab:balseed} reports the balanced LOEO seed-wise scores: balanced LOEO-classroom spans 0.5020--0.5893, balanced LOEO-hall spans 0.5393--0.5993, and balanced LOEO-office spans 0.5767--0.5947.
+
+\begin{table}[!t]
+\caption{Seed-wise accuracy and macro-F1 for primary protocols.\label{tab:seedwise}}
+\centering
+\scriptsize
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}llcc}
+\toprule
+\textbf{Protocol} & \textbf{Seed} & \textbf{Acc.} & \textbf{Macro-F1}\\
+\midrule
+Random & 7 & 0.7218 & 0.7234\\
+Random & 11 & 0.7098 & 0.6990\\
+Random & 13 & 0.7302 & 0.7129\\
+LOEO-classroom & 7 & 0.6034 & 0.5860\\
+LOEO-classroom & 11 & 0.5883 & 0.5616\\
+LOEO-classroom & 13 & 0.6056 & 0.5656\\
+LOEO-hall & 7 & 0.6993 & 0.6921\\
+LOEO-hall & 11 & 0.6427 & 0.6282\\
+LOEO-hall & 13 & 0.6660 & 0.6353\\
+LOEO-office & 7 & 0.6550 & 0.6298\\
+LOEO-office & 11 & 0.6603 & 0.6155\\
+LOEO-office & 13 & 0.6450 & 0.6123\\
+Balanced random & 7 & 0.6611 & 0.6415\\
+Balanced random & 11 & 0.6711 & 0.6405\\
+Balanced random & 13 & 0.6589 & 0.6370\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[!t]
+\caption{Seed-wise balanced LOEO accuracy and macro-F1.\label{tab:balseed}}
+\centering
+\scriptsize
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}llcc}
+\toprule
+\textbf{Protocol} & \textbf{Seed} & \textbf{Acc.} & \textbf{Macro-F1}\\
+\midrule
+Balanced LOEO-classroom & 7 & 0.5020 & 0.4624\\
+Balanced LOEO-classroom & 11 & 0.5447 & 0.5453\\
+Balanced LOEO-classroom & 13 & 0.5893 & 0.5478\\
+Balanced LOEO-hall & 7 & 0.5993 & 0.5773\\
+Balanced LOEO-hall & 11 & 0.5553 & 0.5380\\
+Balanced LOEO-hall & 13 & 0.5393 & 0.4974\\
+Balanced LOEO-office & 7 & 0.5833 & 0.5462\\
+Balanced LOEO-office & 11 & 0.5767 & 0.5511\\
+Balanced LOEO-office & 13 & 0.5947 & 0.5704\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Figure~\ref{fig:protocols} summarizes the multi-seed protocol comparisons.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.92\textwidth]{expanded_protocol_comparison.pdf}
+\caption{Gesture accuracy and macro-F1 across grouped-random, leave-one-environment, class-balanced, and environment-probe protocols. Environment classification has three classes; its chance level is $1/3$.\label{fig:protocols}}
+\end{figure*}
+
+\subsection{Per-Class Behavior}
+
+Table~\ref{tab:perclass} reports mean per-class accuracy across the three seeds for the standard protocols. Under grouped-random evaluation, Push\&Pull, Sweep, Clap, and Slide exceed 0.81, whereas Draw-O falls to 0.3687 and Draw-Zigzag to 0.5821. Under LOEO, Draw-O and Draw-Zigzag remain the weakest classes in every held-out room; LOEO-classroom Draw-Zigzag mean accuracy is only 0.1926, and LOEO-office Draw-O falls to 0.1513. Table~\ref{tab:balper} shows that class balancing does not remove this pattern: balanced-random Draw-O is 0.3932 and Draw-Zigzag is 0.3295, and balanced LOEO further depresses several of the harder classes (for example, balanced LOEO-classroom Draw-Zigzag is 0.1227). These class-wise gaps indicate that the protocol difference is not confined to a single gesture.
+
+\begin{table}[!t]
+\caption{Three-seed mean per-class accuracy for random and LOEO protocols.\label{tab:perclass}}
+\centering
+\scriptsize
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lcccc}
+\toprule
+\textbf{Class} & \textbf{Random} & \textbf{LOEO-C} & \textbf{LOEO-H} & \textbf{LOEO-O}\\
+\midrule
+Push\&Pull & 0.8381 & 0.7716 & 0.8493 & 0.8707\\
+Sweep & 0.8419 & 0.8963 & 0.8133 & 0.8973\\
+Clap & 0.8696 & 0.7615 & 0.8387 & 0.9660\\
+Slide & 0.8177 & 0.6685 & 0.7720 & 0.6627\\
+Draw-O & 0.3687 & 0.3043 & 0.4627 & 0.1513\\
+Draw-Zigzag & 0.5821 & 0.1926 & 0.2800 & 0.3727\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[!t]
+\caption{Three-seed mean per-class accuracy under class-balanced protocols.\label{tab:balper}}
+\centering
+\scriptsize
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lcccc}
+\toprule
+\textbf{Class} & \textbf{Bal-rand} & \textbf{Bal-C} & \textbf{Bal-H} & \textbf{Bal-O}\\
+\midrule
+Push\&Pull & 0.7487 & 0.7333 & 0.5693 & 0.8653\\
+Sweep & 0.8416 & 0.8027 & 0.7627 & 0.8267\\
+Clap & 0.8997 & 0.5960 & 0.7867 & 0.7987\\
+Slide & 0.7467 & 0.5787 & 0.7973 & 0.6280\\
+Draw-O & 0.3932 & 0.4387 & 0.3400 & 0.2400\\
+Draw-Zigzag & 0.3295 & 0.1227 & 0.1320 & 0.1507\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Averaged row-normalized confusion for the grouped-random protocol (Table~\ref{tab:cmrand}) concentrates errors between Draw-O and Draw-Zigzag and between those classes and Push\&Pull or Sweep. The LOEO-classroom confusion pattern (Table~\ref{tab:cmclass}) shows a sharper collapse of Draw-Zigzag into other classes when the classroom is held out. LOEO-hall and LOEO-office confusion matrices are reported in Appendix~\ref{app:cm}; balanced-random and balanced LOEO-classroom matrices are likewise deferred to the appendix.
+
+\begin{table}[!t]
+\caption{Mean row-normalized confusion (\%) for grouped-random evaluation across three seeds. Rows are true classes; columns are predictions in the same order as Table~\ref{tab:perclass}.\label{tab:cmrand}}
+\centering
+\scriptsize
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lcccccc}
+\toprule
+ & P\&P & Sw & Cl & Sl & DO & DZ\\
+\midrule
+P\&P & 84.0 & 0.7 & 1.4 & 1.3 & 7.3 & 5.3\\
+Sw & 0.4 & 84.1 & 0.1 & 5.1 & 4.7 & 5.7\\
+Cl & 3.1 & 0.5 & 87.0 & 7.4 & 1.1 & 0.9\\
+Sl & 2.3 & 4.7 & 5.1 & 81.9 & 2.8 & 3.2\\
+DO & 15.8 & 10.7 & 0.3 & 4.2 & 36.7 & 32.3\\
+DZ & 14.0 & 9.9 & 0.3 & 3.6 & 13.9 & 58.2\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[!t]
+\caption{Mean row-normalized confusion (\%) for LOEO-classroom across three seeds.\label{tab:cmclass}}
+\centering
+\scriptsize
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lcccccc}
+\toprule
+ & P\&P & Sw & Cl & Sl & DO & DZ\\
+\midrule
+P\&P & 77.2 & 3.7 & 1.5 & 2.5 & 11.1 & 4.1\\
+Sw & 1.4 & 89.6 & 0.1 & 2.8 & 4.4 & 1.6\\
+Cl & 3.4 & 2.6 & 76.1 & 15.4 & 1.2 & 1.2\\
+Sl & 4.9 & 17.3 & 3.2 & 66.8 & 3.5 & 4.2\\
+DO & 24.9 & 27.0 & 0.6 & 2.7 & 30.4 & 14.4\\
+DZ & 24.1 & 29.5 & 0.3 & 2.4 & 24.4 & 19.3\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\subsection{Within-Room Leave-One-User Controls}
+
+Within-room LOUO accuracy with seed 7 ranges from 0.3947 to 0.7507 in the classroom, 0.3507 to 0.3827 in the hall, and 0.3787 to 0.6027 in the office (Table~\ref{tab:louo}; Figure~\ref{fig:within}). Classroom user 17 is the lowest at 0.3947; users 5 and 13 reach 0.7453 and 0.7507. Hall comparisons are date-confounded because the two compatible hall users were recorded on different dates. These broad ranges show that participant transfer also varies substantially; the one-seed controls are descriptive, not uncertainty estimates.
+
+\begin{table}[!t]
+\caption{Within-room leave-one-user-out accuracy and macro-F1 (seed 7). Hall rows are date-confounded.\label{tab:louo}}
+\centering
+\scriptsize
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}llcc}
+\toprule
+\textbf{Room} & \textbf{Held-out user} & \textbf{Acc.} & \textbf{Macro-F1}\\
+\midrule
+Classroom & 5 & 0.7453 & 0.7405\\
+Classroom & 10 & 0.6813 & 0.6628\\
+Classroom & 11 & 0.7000 & 0.6950\\
+Classroom & 12 & 0.6893 & 0.6493\\
+Classroom & 13 & 0.7507 & 0.7355\\
+Classroom & 14 & 0.6880 & 0.6663\\
+Classroom & 15 & 0.6800 & 0.6719\\
+Classroom & 16 & 0.7213 & 0.7136\\
+Classroom & 17 & 0.3947 & 0.3834\\
+Hall$^\dagger$ & 1 & 0.3507 & 0.3055\\
+Hall$^\dagger$ & 6 & 0.3827 & 0.3612\\
+Office & 3 & 0.6027 & 0.5811\\
+Office & 7 & 0.3787 & 0.3797\\
+Office & 8 & 0.5507 & 0.5530\\
+Office & 9 & 0.5173 & 0.5034\\
+\bottomrule
+\multicolumn{4}{l}{\scriptsize $^\dagger$Date-confounded: held-out user changes capture date.}
+\end{tabular*}
+\end{table}
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.92\textwidth]{within_room_leave_user.pdf}
+\caption{Within-room leave-one-user-out accuracy and macro-F1 (seed 7). Hall comparisons are date-confounded. The dashed line marks six-class chance ($1/6$).\label{fig:within}}
+\end{figure*}
+
+\subsection{Selected Within-User Per-Class Detail}
+
+Table~\ref{tab:louopc} reports per-class accuracy for selected one-seed LOUO runs that mark the extremes of Table~\ref{tab:louo}. Classroom user~17 is weak across most gestures, with Draw-Zigzag at 0.1840 and Draw-O at 0.2640, whereas classroom users~5 and~13 remain comparatively strong on Push\&Pull, Sweep, Clap, and Slide. Office user~7 shows a different pattern: Push\&Pull and Sweep fall to 0.1520 and 0.1360 while Draw-Zigzag reaches 0.6800. The date-confounded hall user~1 run is near chance on Sweep (0.0720) and Push\&Pull (0.1200). These details are descriptive single-seed snapshots; they are included to document where leave-one-user transfer fails rather than to estimate uncertainty.
+
+\begin{table}[!t]
+\caption{Per-class accuracy for selected within-room LOUO runs (seed 7).\label{tab:louopc}}
+\centering
+\scriptsize
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lcccccc}
+\toprule
+\textbf{Held-out} & P\&P & Sw & Cl & Sl & DO & DZ\\
+\midrule
+Class-user 17 & 0.456 & 0.792 & 0.304 & 0.368 & 0.264 & 0.184\\
+Class-user 5 & 0.848 & 0.840 & 0.920 & 0.856 & 0.512 & 0.496\\
+Class-user 13 & 0.880 & 0.920 & 0.984 & 0.824 & 0.440 & 0.456\\
+Office-user 7 & 0.152 & 0.136 & 0.392 & 0.552 & 0.360 & 0.680\\
+Hall-user 1$^\dagger$ & 0.120 & 0.072 & 0.656 & 0.648 & 0.456 & 0.152\\
+\bottomrule
+\multicolumn{7}{l}{\scriptsize $^\dagger$Date-confounded.}
+\end{tabular*}
+\end{table}
+
+\section{Discussion}
+
+The class-balanced results strengthen the conclusion that evaluation protocol matters for this raw-CSI baseline: the random-to-LOEO gap persists after matching gesture counts. Per-class tables show that harder gestures (Draw-O and Draw-Zigzag) contribute disproportionately to residual error under both random and LOEO evaluation, and the appendix confusion matrices show that those classes absorb much of the cross-environment confusion mass. The near-perfect environment probe also shows that capture-domain information is readily recoverable from the representation. Together, these observations motivate environment-disjoint evaluation and explicit domain diagnostics, consistent with broader concerns about shortcut learning~\cite{geirhos}.
+
+They do not establish a causal room shortcut. Rooms are linked to different dates and participant sets, and the office has only one compatible date. The probe may exploit user composition or date-specific acquisition conditions. Three seeds provide only a small view of training variability; the within-room user runs use one seed. The study also tests one amplitude-only CNN and one dataset subset, so it does not establish that other CSI models or complex-valued pipelines behave similarly. A causal analysis would require crossed room/date/user collections or interventions that independently alter room cues while preserving participants and gesture recordings.
+
+\section{Conclusions}
+
+On 11,250 Widar3.0 gesture instances, grouped-random accuracy exceeds leave-one-environment accuracy for a raw-CSI amplitude CNN, and the gap remains under class balancing. Per-class metrics, confusion matrices, seed-wise ranges, and within-room user controls further document where transfer fails. A separate environment probe identifies capture domain with near-perfect accuracy, but room, date, and participant effects cannot be separated in the available collection. The evidence supports a cross-capture-domain evaluation warning, not a room-only causal claim. Future work should use crossed acquisition designs and controlled feature interventions to test shortcut mechanisms directly.
+
+\section*{Data Availability Statement}
+
+The Widar3.0 CSI dataset analyzed in this study is publicly available from IEEE DataPort at \url{https://doi.org/10.21227/7znf-qp86}. Code and derived result tables supporting this study are available in a public repository: [anonymous repository link].
+
+\section*{Conflict of Interest}
+
+The authors declare no conflict of interest.
+
+\begin{thebibliography}{99}
+
+\bibitem{zheng2019}
+Zheng Y, Zhang Y, Qian K, Zhang G, Liu Y, Wu C, Yang Z. Zero-effort cross-domain gesture recognition with Wi-Fi. In: \emph{Proceedings of the 17th Annual International Conference on Mobile Systems, Applications, and Services (MobiSys)}. Seoul, Republic of Korea; 2019:313--325. \url{https://doi.org/10.1145/3307334.3326081}.
+
+\bibitem{zhang2022}
+Zhang Y, Zheng Y, Qian K, Zhang G, Liu Y, Wu C, Yang Z. Widar3.0: Zero-effort cross-domain gesture recognition with Wi-Fi. \emph{IEEE Trans Pattern Anal Mach Intell}. 2022;44(12):8671--8688. \url{https://doi.org/10.1109/TPAMI.2021.3105387}.
+
+\bibitem{dataset}
+Yang Z, et al. Widar 3.0: WiFi-based activity recognition dataset. IEEE DataPort; 2020. \url{https://doi.org/10.21227/7znf-qp86}.
+
+\bibitem{geirhos}
+Geirhos R, Jacobsen JH, Michaelis C, Zemel R, Brendel W, Bethge M, Wichmann FA. Shortcut learning in deep neural networks. \emph{Nat Mach Intell}. 2020;2(11):665--673. \url{https://doi.org/10.1038/s42256-020-00257-z}.
+
+\bibitem{halperin}
+Halperin D, Hu W, Sheth A, Wetherall D. Tool release: Gathering 802.11n traces with channel state information. \emph{ACM SIGCOMM Comput Commun Rev}. 2011;41(1):53. \url{https://doi.org/10.1145/1925861.1925870}.
+
+\end{thebibliography}
+
+\appendix
+\section{Additional Confusion Matrices}
+\label{app:cm}
+
+Tables~\ref{tab:cmhall}--\ref{tab:cmprobe} report mean row-normalized confusion matrices (\%) for LOEO-hall, LOEO-office, balanced-random, balanced LOEO variants, and the environment probe. As in the main text, rows are true classes and columns are predictions in the order Push\&Pull, Sweep, Clap, Slide, Draw-O, Draw-Zigzag.
+
+\begin{table}[!t]
+\caption{Mean row-normalized confusion (\%) for LOEO-hall.\label{tab:cmhall}}
+\centering
+\scriptsize
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lcccccc}
+\toprule
+ & P\&P & Sw & Cl & Sl & DO & DZ\\
+\midrule
+P\&P & 84.9 & 0.5 & 0.8 & 0.8 & 10.5 & 2.4\\
+Sw & 1.1 & 81.3 & 0.9 & 6.7 & 4.1 & 5.9\\
+Cl & 11.1 & 0.0 & 83.9 & 4.5 & 0.5 & 0.0\\
+Sl & 6.5 & 2.1 & 7.1 & 77.2 & 5.6 & 1.5\\
+DO & 17.1 & 19.1 & 0.7 & 4.8 & 46.3 & 12.1\\
+DZ & 22.0 & 8.9 & 1.9 & 13.7 & 25.5 & 28.0\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[!t]
+\caption{Mean row-normalized confusion (\%) for LOEO-office.\label{tab:cmoffice}}
+\centering
+\scriptsize
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lcccccc}
+\toprule
+ & P\&P & Sw & Cl & Sl & DO & DZ\\
+\midrule
+P\&P & 87.1 & 0.1 & 6.1 & 0.5 & 1.7 & 4.5\\
+Sw & 0.5 & 89.7 & 0.2 & 2.2 & 1.6 & 5.8\\
+Cl & 2.0 & 0.1 & 96.6 & 1.3 & 0.0 & 0.0\\
+Sl & 2.9 & 7.9 & 19.3 & 66.3 & 0.9 & 2.8\\
+DO & 38.5 & 15.3 & 1.4 & 4.0 & 15.1 & 25.7\\
+DZ & 43.9 & 5.9 & 1.9 & 2.4 & 8.6 & 37.3\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[!t]
+\caption{Mean row-normalized confusion (\%) for balanced-random evaluation.\label{tab:cmbalr}}
+\centering
+\scriptsize
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lcccccc}
+\toprule
+ & P\&P & Sw & Cl & Sl & DO & DZ\\
+\midrule
+P\&P & 75.1 & 1.4 & 7.2 & 1.2 & 8.1 & 7.2\\
+Sw & 0.2 & 84.3 & 0.4 & 6.2 & 4.9 & 3.9\\
+Cl & 2.6 & 0.2 & 90.0 & 6.7 & 0.2 & 0.2\\
+Sl & 1.1 & 7.2 & 12.0 & 75.3 & 2.2 & 2.2\\
+DO & 16.1 & 13.2 & 3.1 & 4.5 & 38.8 & 24.2\\
+DZ & 16.9 & 9.1 & 5.7 & 6.4 & 29.2 & 32.6\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[!t]
+\caption{Mean row-normalized confusion (\%) for balanced LOEO-classroom.\label{tab:cmbalc}}
+\centering
+\scriptsize
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lcccccc}
+\toprule
+ & P\&P & Sw & Cl & Sl & DO & DZ\\
+\midrule
+P\&P & 73.3 & 2.3 & 2.5 & 2.4 & 16.3 & 3.2\\
+Sw & 1.1 & 80.3 & 0.0 & 3.3 & 13.1 & 2.3\\
+Cl & 7.7 & 4.3 & 59.6 & 23.5 & 2.3 & 2.7\\
+Sl & 2.4 & 26.8 & 3.7 & 57.9 & 6.1 & 3.1\\
+DO & 24.1 & 18.8 & 0.5 & 2.7 & 43.9 & 10.0\\
+DZ & 22.8 & 20.1 & 0.9 & 2.4 & 41.5 & 12.3\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+
+\begin{table}[!t]
+\caption{Mean row-normalized confusion (\%) for balanced LOEO-hall.\label{tab:cmbalh}}
+\centering
+\scriptsize
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lcccccc}
+\toprule
+ & P\&P & Sw & Cl & Sl & DO & DZ\\
+\midrule
+P\&P & 56.9 & 2.4 & 6.7 & 7.7 & 17.3 & 8.9\\
+Sw & 0.3 & 76.3 & 0.3 & 18.5 & 3.1 & 1.6\\
+Cl & 10.0 & 0.0 & 78.7 & 9.9 & 1.1 & 0.4\\
+Sl & 0.8 & 6.0 & 9.2 & 79.7 & 4.0 & 0.3\\
+DO & 6.0 & 31.7 & 2.3 & 16.8 & 34.0 & 9.2\\
+DZ & 11.3 & 17.6 & 4.9 & 28.8 & 24.1 & 13.2\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[!t]
+\caption{Mean row-normalized confusion (\%) for balanced LOEO-office.\label{tab:cmbalo}}
+\centering
+\scriptsize
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lcccccc}
+\toprule
+ & P\&P & Sw & Cl & Sl & DO & DZ\\
+\midrule
+P\&P & 86.5 & 0.1 & 6.4 & 0.5 & 3.2 & 3.2\\
+Sw & 1.7 & 82.7 & 0.3 & 4.8 & 7.3 & 3.2\\
+Cl & 13.9 & 0.1 & 79.9 & 5.1 & 0.4 & 0.7\\
+Sl & 2.5 & 15.3 & 15.5 & 62.8 & 1.6 & 2.3\\
+DO & 42.3 & 14.0 & 0.4 & 3.1 & 24.0 & 16.3\\
+DZ & 56.9 & 4.7 & 2.1 & 0.9 & 20.3 & 15.1\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[!t]
+\caption{Mean row-normalized confusion (\%) for the three-class environment probe.\label{tab:cmprobe}}
+\centering
+\scriptsize
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lccc}
+\toprule
+ & Classroom & Hall & Office\\
+\midrule
+Classroom & 100.0 & 0.0 & 0.0\\
+Hall & 0.0 & 100.0 & 0.0\\
+Office & 0.0 & 0.0 & 100.0\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+
+\setcounter{table}{0}
+\section{Within-Room Per-Class Completeness}
+\label{app:louopc}
+
+Table~\ref{tab:classpc} lists per-class accuracy for every classroom LOUO run (seed 7). Table~\ref{tab:officepc} lists the corresponding office runs. Hall per-class scores for the two date-confounded users appear in Table~\ref{tab:hallpc}.
+
+\begin{table}[!t]
+\caption{Classroom LOUO per-class accuracy (seed 7).\label{tab:classpc}}
+\centering
+\scriptsize
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lcccccc}
+\toprule
+\textbf{User} & P\&P & Sw & Cl & Sl & DO & DZ\\
+\midrule
+5 & 0.848 & 0.840 & 0.920 & 0.856 & 0.512 & 0.496\\
+10 & 0.928 & 0.936 & 0.936 & 0.640 & 0.288 & 0.360\\
+11 & 0.784 & 0.824 & 0.952 & 0.768 & 0.464 & 0.408\\
+12 & 0.928 & 0.880 & 0.984 & 0.816 & 0.248 & 0.280\\
+13 & 0.880 & 0.920 & 0.984 & 0.824 & 0.440 & 0.456\\
+14 & 0.664 & 0.984 & 0.920 & 0.920 & 0.408 & 0.232\\
+15 & 0.728 & 0.768 & 0.984 & 0.760 & 0.536 & 0.304\\
+16 & 0.920 & 0.880 & 0.984 & 0.720 & 0.392 & 0.432\\
+17 & 0.456 & 0.792 & 0.304 & 0.368 & 0.264 & 0.184\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[!t]
+\caption{Office LOUO per-class accuracy (seed 7).\label{tab:officepc}}
+\centering
+\scriptsize
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lcccccc}
+\toprule
+\textbf{User} & P\&P & Sw & Cl & Sl & DO & DZ\\
+\midrule
+3 & 0.784 & 0.664 & 0.760 & 0.824 & 0.440 & 0.144\\
+7 & 0.152 & 0.136 & 0.392 & 0.552 & 0.360 & 0.680\\
+8 & 0.464 & 0.672 & 0.944 & 0.496 & 0.280 & 0.448\\
+9 & 0.368 & 0.848 & 0.528 & 0.808 & 0.192 & 0.360\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[!t]
+\caption{Hall LOUO per-class accuracy (seed 7; date-confounded).\label{tab:hallpc}}
+\centering
+\scriptsize
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lcccccc}
+\toprule
+\textbf{User} & P\&P & Sw & Cl & Sl & DO & DZ\\
+\midrule
+1 & 0.120 & 0.072 & 0.656 & 0.648 & 0.456 & 0.152\\
+6 & 0.264 & 0.048 & 0.416 & 0.680 & 0.592 & 0.296\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\end{document}
