@@ -1,0 +1,52 @@
+{
+  "by_environment": {
+    "classroom": 6750,
+    "hall": 1500,
+    "office": 3000
+  },
+  "by_environment_date": {
+    "classroom/20181130": 6750,
+    "hall/20181204": 750,
+    "hall/20181209": 750,
+    "office/20181211": 3000
+  },
+  "by_environment_gesture": {
+    "classroom/g1": 1125,
+    "classroom/g2": 1125,
+    "classroom/g3": 1125,
+    "classroom/g4": 1125,
+    "classroom/g5": 1125,
+    "classroom/g6": 1125,
+    "hall/g1": 250,
+    "hall/g2": 250,
+    "hall/g3": 250,
+    "hall/g4": 250,
+    "hall/g5": 250,
+    "hall/g6": 250,
+    "office/g1": 500,
+    "office/g2": 500,
+    "office/g3": 500,
+    "office/g4": 500,
+    "office/g5": 500,
+    "office/g6": 500
+  },
+  "by_environment_user": {
+    "classroom/user10": 750,
+    "classroom/user11": 750,
+    "classroom/user12": 750,
+    "classroom/user13": 750,
+    "classroom/user14": 750,
+    "classroom/user15": 750,
+    "classroom/user16": 750,
+    "classroom/user17": 750,
+    "classroom/user5": 750,
+    "hall/user1": 750,
+    "hall/user6": 750,
+    "office/user3": 750,
+    "office/user7": 750,
+    "office/user8": 750,
+    "office/user9": 750
+  },
+  "n_files": 67496,
+  "n_instances": 11250
+}
